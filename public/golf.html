@@ -718,6 +718,17 @@ body.pres #s-nights .hz{height:auto}
 body.pres #s-nights .hz-stick{position:relative;height:100%}
 .dk .seg button[aria-pressed="true"]{background:var(--gold);color:#0D1712}
 body.pres .hz-track{overflow-x:auto;transform:none!important}body.pres .hz-bar{display:none}
+/* ---- review fixes ---- */
+html,body{margin:0}
+.nav.solid .btn:not(.pri){color:var(--ink)}
+.hz-stick{grid-template-columns:minmax(0,1fr)}.hz-stick>*{min-width:0}
+.meta-img::after,.igp .im::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(5,10,8,.78))}
+.meta-img .ov,.igp .im .ov{z-index:1}
+.pcard.demo{grid-template-columns:minmax(0,1fr)}
+.eng{grid-auto-flow:dense}.eng .c{grid-column:span 4;grid-row:span 1}.eng .d{grid-column:span 7;grid-row:span 2}.eng .e{grid-column:span 5;grid-row:span 2}
+.eng figure::after,.mosaic figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(5,10,8,.72));pointer-events:none}
+.eng figcaption,.mosaic figcaption{z-index:1}
+.pts>div>div{display:block;padding:0;border:0}
 
 </style>
 </head>
@@ -743,7 +754,7 @@ body.pres .hz-track{overflow-x:auto;transform:none!important}body.pres .hz-bar{d
 <section class="sec" id="s-hero" data-title="Fill the Bays">
   <div class="bg" id="hero-bg"><img src="https://images.unsplash.com/photo-1505794718076-13e166c01a33?auto=format&fit=crop&w=2400&q=72" alt="Golfer silhouetted against a sunset sky" fetchpriority="high"></div>
   <div class="shade"></div>
-  <svg class="tracer" id="tracer" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path id="tr-path" d="M 1010 610 C 1080 300, 1250 140, 1420 250"/><circle id="tr-ball" r="5" cx="1010" cy="610"/></svg>
+  <svg class="tracer" id="tracer" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path id="tr-path" d="M 760 600 C 860 210, 1150 110, 1340 270"/><circle id="tr-ball" r="5" cx="760" cy="600"/></svg>
   <div class="wrap">
     <div class="hero-k rv"><span>For indoor golf studios &amp; golf lounges</span><span>San Diego &amp; Orange County</span></div>
     <h1 class="hero-h rv">The bays are built. <b>Let’s keep them full.</b></h1>
@@ -927,13 +938,13 @@ body.pres .hz-track{overflow-x:auto;transform:none!important}body.pres .hz-bar{d
       </div>
     </div>
     <div class="work rv">
-      <img src="https://dailygrindmediapro.com/images/photography/events/dgm-events-24.jpg" alt="DGM event photography" loading="lazy">
-      <img src="https://dailygrindmediapro.com/images/photography/portraits/dgm-portraits-05.jpg" alt="DGM portrait photography" loading="lazy">
-      <img src="https://dailygrindmediapro.com/images/photography/events/dgm-events-30.jpg" alt="DGM event photography" loading="lazy">
-      <img src="https://dailygrindmediapro.com/images/hero-poster.jpg" alt="DGM production" loading="lazy">
-      <img src="https://dailygrindmediapro.com/images/photography/events/dgm-events-13.jpg" alt="DGM event photography" loading="lazy">
+      <img src="https://dailygrindmediapro.com/images/photography/commercial/dgm-sail-time-sf-01.jpg" alt="DGM commercial photography, San Francisco" loading="lazy">
+      <img src="https://dailygrindmediapro.com/images/photography/portraits/dgm-portraits-01.jpg" alt="DGM portrait photography" loading="lazy">
+      <img src="https://dailygrindmediapro.com/images/photography/commercial/dgm-sail-time-sf-15.jpg" alt="DGM commercial photography on the water" loading="lazy">
+      <img src="https://dailygrindmediapro.com/images/photography/portraits/dgm-portraits-25.jpg" alt="DGM portrait photography" loading="lazy">
+      <img src="https://dailygrindmediapro.com/images/photography/products/dgm-products-08.jpg" alt="DGM product photography" loading="lazy">
     </div>
-    <p class="work-cap">Recent DGM work · events, portraits and production · dailygrindmediapro.com</p>
+    <p class="work-cap">Recent DGM work · commercial, portraits and product · dailygrindmediapro.com</p>
   </div>
 </section>
 
@@ -1032,10 +1043,10 @@ function hzUpdate(){if(!hzOn()){track.style.transform='';return}const r=hz.getBo
    rebuilt for indoor golf. */
 const SOURCES={instagram:{l:'Instagram',d:'Sponsored reel · league night'},google:{l:'Google Search',d:'Search ad · “indoor golf near me”'},maps:{l:'Google Maps',d:'Business Profile · Website button'},referral:{l:'Referral',d:'Friend shared the group page'}};
 const PST=['New Inquiry','Contacted','Package Sent','Follow-Up','Deposit Paid','Booked / Lost'];
-const TYPES=['Team outing / corporate','Client night','Birthday or celebration','League sign-up','Lessons or fitting','Membership info','Bay for a small group'];
+const TYPES=['Team outing','Client night','Birthday or celebration','League sign-up','Lessons or fitting','Membership info','Bay for a small group'];
 const SIZES=['2–4','5–10','11–20','20+'];
-const nextThu=()=>{const d=new Date();d.setDate(d.getDate()+((4-d.getDay()+7)%7||7)+14);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
-const SAMPLE={name:'Taylor Brooks',phone:'(858) 555-0142',email:'taylor.brooks@example.com',type:'Team outing / corporate',date:nextThu(),size:'11–20',desc:'Team outing for our sales group. Mostly beginners. Food and drinks, and maybe a closest-to-the-pin contest.',sms:true,mkt:false};
+const nextThu=()=>{const d=new Date();d.setDate(d.getDate()+((4-d.getDay()+7)%7||7)+35);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const SAMPLE={name:'Taylor Brooks',phone:'(858) 555-0142',email:'taylor.brooks@example.com',type:'Team outing',date:nextThu(),size:'11–20',desc:'Team outing for our sales group. Mostly beginners. Food and drinks, and maybe a closest-to-the-pin contest.',sms:true,mkt:false};
 const SAMPLE_CARDS=[{n:'Sample · Birthday',s:'8 guests · Saturday',st:0},{n:'Sample · League',s:'Thursday league · 2 players',st:0},{n:'Sample · Client night',s:'14 guests · Wednesday',st:1},{n:'Sample · Corporate',s:'All bays · Tuesday afternoon',st:2},{n:'Sample · Holiday party',s:'30 guests · December',st:3},{n:'Sample · Bachelor party',s:'10 guests',st:4},{n:'Sample · Team outing',s:'18 guests',st:5,won:true}];
 const J={st:'discover',src:'instagram',lead:null,pipe:0,lost:false,thread:[],feed:[],timers:[],reviewed:false,qAt:0,fAt:0};
 const ORDER=['discover','landing','form','reply','crm','pipeline','review'];
@@ -1063,7 +1074,7 @@ function viewLanding(){return`<div class="lp" data-view="lp"><div class="lp-nav"
  <div class="lp-hero"><img src="${U(IMG.golfBar,800)}" alt="Golf lounge bay"><div class="c"><div class="lp-ey">Indoor golf · Full bar · Open late</div><h1>Bays, drinks and <b>room for your crew.</b></h1><p>Team outings, client nights, birthdays and leagues. No experience needed.</p><div class="lp-ctas"><button class="lpb" data-lp-form>Plan a group night</button><button class="lpb ghost" data-lp-jump="lp-nights">See the options</button></div></div></div>
  <div class="lp-trust"><div><b>[#] bays</b>TrackMan simulators</div><div><b>Full bar</b>Food &amp; drink packages</div><div><b>Leagues</b>Every week, all levels</div><div><b>Coaches</b>Lessons &amp; fitting</div></div>
  <div class="lp-sec" id="lp-nights"><div class="lp-ey">Pick your night</div><h2>What are you <i>planning?</i></h2><div class="nights2">
-  <button data-pick="Team outing / corporate"><img src="${U(IMG.toast,400)}" alt=""><span>Team outings<small>All bays · packages</small></span></button>
+  <button data-pick="Team outing"><img src="${U(IMG.toast,400)}" alt=""><span>Team outings<small>All bays · packages</small></span></button>
   <button data-pick="League sign-up"><img src="${U(IMG.rangeBays,400)}" alt=""><span>Leagues<small>Thursdays · all levels</small></span></button>
   <button data-pick="Birthday or celebration"><img src="${U(IMG.friendsDrinks,400)}" alt=""><span>Celebrations<small>Birthdays · parties</small></span></button>
   <button data-pick="Lessons or fitting"><img src="${U(IMG.swing8,400)}" alt=""><span>Lessons<small>Coaches · fitting</small></span></button></div></div>
@@ -1141,7 +1152,7 @@ function ingest(lead,silent){clearTimers();J.lead=lead;J.pipe=0;J.lost=false;J.r
  const L=lead;const src=SOURCES[L.src||J.src];
  if(!silent){setStage('reply')}
  renderCRM(true);renderBoard(true);renderAuto();renderRep();
- pushThread([{t:`Hi ${first(L.name)}, this is Your Venue. Got your request: ${L.type.toLowerCase()} for ${L.size} on ${niceDate(L.date)}.`},{t:'A coordinator will text you bay options and food & drink packages shortly. Reply here anytime with questions.'},{t:'Your Venue · [Address] · Open late',meta:'Would send · not sent · proposed copy'}]);
+ pushThread([{t:`Hi ${first(L.name)}, this is Your Venue. Got your request for a ${L.type.toLowerCase()} for ${L.size} guests on ${niceDate(L.date)}.`},{t:'A coordinator will text you bay options and food & drink packages shortly. Reply here anytime with questions.'},{t:'Your Venue · [Address] · Open late',meta:'Would send · not sent · proposed copy'}]);
  pushFeed([{k:'sys',text:`Contact created: ${L.name}`},{text:`Source recorded: ${src.l} · ${src.d}`},{text:`Tagged: ${L.type} · ${L.size} guests`},{text:'Assigned to the events coordinator (example routing)'},{text:'Team notified by SMS and email'},{text:'Task: send bay options and packages (window set by venue)'},{k:'msg',text:L.sms?'SMS acknowledgment to '+L.phone:'Email acknowledgment to '+L.email},{k:'msg',text:L.mkt?'Added to league & events list':'Not added to marketing: no consent'},{k:'sys',text:'Opportunity added: New Inquiry'}]);
 }
 function renderCRM(){const b=$('#crm-b');const L=J.lead;
