@@ -1042,6 +1042,29 @@ body.pres .wire{display:none}
   .l-page{left:52%;right:auto;top:64%;width:min(300px,30%)}
   .cs-tag{bottom:-24px}
 }
+.sayso .k i{background-position:50% 6%}
+@media (min-width:1001px){.l-gbp{width:min(290px,30%)}}
+/* tablet & phone: a structured editorial grid instead of a free collage */
+@media (max-width:1000px){
+  .cs-media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;height:auto;aspect-ratio:auto;max-height:none;margin:28px 0 0}
+  .cs-media .ly{position:relative;left:auto;right:auto;top:auto;bottom:auto;width:auto;height:auto}
+  .l-film{grid-column:1/-1;aspect-ratio:16/10}
+  .l-aerial,.l-life{aspect-ratio:4/3}
+  .l-reel{grid-column:1;grid-row:span 2;align-self:center;justify-self:center;width:82%}
+  .l-event,.l-photo{grid-column:2;aspect-ratio:1}
+  .l-gbp{grid-column:1/-1;width:auto;margin:-36px 12% 0 0;z-index:5}
+  .l-page{grid-column:1/-1;width:auto;margin:-20px 0 0 14%;z-index:6}
+  .cs-tag{position:static;grid-column:1/-1;margin-top:4px}
+}
+@media (max-width:560px){.l-gbp,.l-page{top:auto}}
+@media (max-width:1000px){
+  .l-film{grid-row:1}
+  .l-aerial{grid-column:1;grid-row:2}.l-life{grid-column:2;grid-row:2}
+  .l-reel{grid-column:1;grid-row:3/5;justify-self:stretch;width:auto;padding:0 10%}
+  .l-event{grid-column:2;grid-row:3}.l-photo{grid-column:2;grid-row:4}
+  .l-gbp{grid-row:5}.l-page{grid-row:6}.cs-tag{grid-row:7}
+}
+@media (max-width:1000px){.l-gbp{margin:6px 12% 0 0}.l-page{margin:-28px 0 0 14%}}
 
 </style>
 </head>
