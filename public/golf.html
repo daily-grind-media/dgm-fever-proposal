@@ -1076,6 +1076,7 @@ img[src*="rangeAction"]{object-position:60% 45%}
 .pg-hero{min-height:0;aspect-ratio:16/9}
 .pg-hero img{object-position:45% 38%}
 @media (min-width:1001px){.pg-hero{aspect-ratio:16/10}}
+img[src*="lessonCoach"]{object-position:42% 40%}
 
 </style>
 </head>
@@ -1161,7 +1162,7 @@ img[src*="rangeAction"]{object-position:60% 45%}
         <article class="night"><img src="golf-media/stock/toast-1200.webp" alt="" loading="lazy"><div class="c"><span class="no">02 · High ticket</span><h3>Corporate <i>outings</i></h3><p>One booking fills every bay on a Tuesday afternoon, and introduces you to a dozen new players.</p><span class="we">We make: event film · group package page · employer outreach</span></div></article>
         <article class="night"><img src="golf-media/stock/coupleDusk-1200.webp" alt="" loading="lazy"><div class="c"><span class="no">03 · Weekends</span><h3>Date <i>nights</i></h3><p>No dress code, no pace of play, a drink in hand. The easiest first visit there is.</p><span class="we">We make: lifestyle reels · Google photos · booking ads</span></div></article>
         <article class="night"><img src="golf-media/stock/friendsDrinks-1200.webp" alt="" loading="lazy"><div class="c"><span class="no">04 · Groups</span><h3>Birthdays <i>&amp; groups</i></h3><p>Every group of eight is eight people who now know where you are.</p><span class="we">We make: group page · inquiry follow-up · review requests</span></div></article>
-        <article class="night"><img src="golf-media/swing-group.jpg" alt="" loading="lazy"><div class="c"><span class="no">05 · Year-round</span><h3>Lessons <i>&amp; fitting</i></h3><p>Coaches and launch monitors turn curious beginners into regulars who track their numbers.</p><span class="we">We make: coach spotlights · before/after clips · lesson booking</span></div></article>
+        <article class="night"><img src="golf-media/stock/lessonCoach-1200.jpg" alt="Golf instructor adjusting a student's grip" loading="lazy"><div class="c"><span class="no">05 · Year-round</span><h3>Lessons <i>&amp; fitting</i></h3><p>Coaches and launch monitors turn curious beginners into regulars who track their numbers.</p><span class="we">We make: coach spotlights · before/after clips · lesson booking</span></div></article>
         <article class="night"><img src="golf-media/stock/golfBar-1200.webp" alt="" loading="lazy"><div class="c"><span class="no">06 · Recurring</span><h3><i>Members</i></h3><p>Monthly revenue you can count on. The follow-up invites regulars in at the right moment.</p><span class="we">We make: member offer · visit-based invites · perks content</span></div></article>
       </div>
       <div class="hz-foot" aria-hidden="true"><span class="hz-count"><b id="hz-n">01</b> / 06</span><div class="hz-bar"><i id="hz-bar"></i></div></div>
@@ -1351,8 +1352,8 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.query
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2800)}
-const U=(k,w)=>`golf-media/stock/${k}-${w}.${k==='rangeAction'?'jpg':'webp'}`;
-const IMG={"heroSil": "heroSil", "floodA": "floodA", "floodB": "floodB", "ball2": "ball2", "driverSun": "driverSun", "coupleDusk": "coupleDusk", "golfBar": "golfBar", "bar": "bar", "friendsDrinks": "friendsDrinks", "friends3": "friends3", "rangeBays": "rangeBays", "simRoom": "simRoom", "sunCourse": "sunCourse", "sunCourse2": "sunCourse2", "lowSun": "lowSun", "aerial1": "aerial1", "aerial2": "aerial2", "aerial3": "aerial3", "ballTee": "ballTee", "ballDriver": "ballDriver", "macro": "macro", "toast": "toast", "tent": "tent", "cup": "cup", "putter": "putter", "swingSun": "swingSun", "swing8": "swing8", "rangeTier": "rangeTier", "bayIndoor": "bayIndoor", "bayNet": "bayNet", "bayNight": "bayNight", "rangeAction": "rangeAction"};
+const U=(k,w)=>`golf-media/stock/${k}-${w}.${/^(rangeAction|lessonCoach)$/.test(k)?'jpg':'webp'}`;
+const IMG={"heroSil": "heroSil", "floodA": "floodA", "floodB": "floodB", "ball2": "ball2", "driverSun": "driverSun", "coupleDusk": "coupleDusk", "golfBar": "golfBar", "bar": "bar", "friendsDrinks": "friendsDrinks", "friends3": "friends3", "rangeBays": "rangeBays", "simRoom": "simRoom", "sunCourse": "sunCourse", "sunCourse2": "sunCourse2", "lowSun": "lowSun", "aerial1": "aerial1", "aerial2": "aerial2", "aerial3": "aerial3", "ballTee": "ballTee", "ballDriver": "ballDriver", "macro": "macro", "toast": "toast", "tent": "tent", "cup": "cup", "putter": "putter", "swingSun": "swingSun", "swing8": "swing8", "rangeTier": "rangeTier", "bayIndoor": "bayIndoor", "bayNet": "bayNet", "bayNight": "bayNight", "rangeAction": "rangeAction", "lessonCoach": "lessonCoach"};
 
 /* =====================================================================
    OFFER — edit tiers, add-ons, terms and contact here.
