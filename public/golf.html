@@ -730,6 +730,12 @@ html,body{margin:0}
 .eng figcaption,.mosaic figcaption{z-index:1}
 .pts>div>div{display:block;padding:0;border:0}
 #s-hero .shade{background:linear-gradient(90deg,rgba(5,8,10,.62) 0%,rgba(5,8,10,.25) 55%,rgba(5,8,10,0) 80%),linear-gradient(180deg,rgba(5,8,10,.5) 0%,rgba(5,8,10,.28) 35%,rgba(8,14,11,.55) 65%,rgba(8,14,11,.9) 86%,#0A120E 100%)}
+.why .pic{aspect-ratio:2/3;overflow:visible;max-width:520px;width:100%;justify-self:center}
+.why .pic>img{object-position:50% 0}
+.why .stack{right:-28px;bottom:-28px;width:40%;aspect-ratio:3/4;margin:0;border:6px solid var(--graphite);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.why .stack img{object-position:50% 15%}
+.why .stack figcaption{position:absolute;left:8px;bottom:8px;font:500 9px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(0,0,0,.7)}
+@media (max-width:900px){.why .pic{max-width:420px}.why .stack{right:-10px;bottom:-16px}}
 
 </style>
 </head>
@@ -926,7 +932,7 @@ html,body{margin:0}
   <span class="secno" aria-hidden="true">08</span>
   <div class="wrap">
     <div class="why">
-      <div class="pic rv"><img src="https://dailygrindmediapro.com/images/team-portrait.jpg" alt="The Daily Grind Media team" loading="lazy"><figcaption>The DGM team · Del Mar</figcaption><div class="stack"><img src="https://dailygrindmediapro.com/images/drone/coastline.jpg" alt="DGM drone footage of the coastline" loading="lazy"></div></div>
+      <div class="pic rv"><img src="https://dailygrindmediapro.com/images/team-portrait.jpg" alt="The Daily Grind Media team" loading="lazy"><figcaption>The DGM team · Del Mar</figcaption><figure class="stack"><img src="https://dailygrindmediapro.com/images/team/walter.jpg" alt="Walter, Daily Grind Media" loading="lazy"><figcaption>Walter · shoots &amp; edits</figcaption></figure></div>
       <div>
         <span class="ey rv" style="color:var(--on-dark-soft)"><b style="color:var(--gold)">08</b>Why Daily Grind Media</span>
         <h2 class="h2 rv" style="margin-top:18px">One local team. <b>Content and the system behind it.</b></h2>
