@@ -1022,6 +1022,27 @@ body.pres .wire{display:none}
 }
 .tracer{width:100%;height:100%}
 
+/* ---------- refinement pass ---------- */
+.c1 figcaption{top:16px;bottom:auto}
+.c1::after{background:linear-gradient(0deg,transparent 60%,rgba(5,10,8,.6))}
+.sayso{margin-top:clamp(110px,13vw,200px)}
+.sayso .k{letter-spacing:-.035em}
+.sayso .k i{background-position:50% 30%}
+.night::after{background:linear-gradient(180deg,rgba(0,0,0,0) 28%,rgba(5,10,8,.55) 55%,rgba(5,10,8,.95))}
+.ghost-type{top:34%}
+.ghost-type span{-webkit-text-stroke-color:rgba(201,163,94,.13)}
+@media (min-width:1001px){
+  .l-film{left:0;top:0;width:56%;height:50%}
+  .l-aerial{right:0;top:3%;width:39%;height:27%}
+  .l-life{right:0;top:33%;width:39%;height:23%}
+  .l-event{left:0;top:56%;width:30%;height:36%}
+  .l-photo{left:32%;top:56%;width:18%;height:36%}
+  .l-reel{right:1%;top:52%;width:16%}
+  .l-gbp{left:30%;top:37%;width:min(320px,40%)}
+  .l-page{left:52%;right:auto;top:64%;width:min(300px,30%)}
+  .cs-tag{bottom:-24px}
+}
+
 </style>
 </head>
 <body>
@@ -1090,9 +1111,9 @@ body.pres .wire{display:none}
       <figure class="c2 ap" data-depth=".1"><img src="https://images.unsplash.com/photo-1762952078331-a680492cffe3?auto=format&fit=crop&w=900&q=72" alt="Golf simulator screen in a lounge room" loading="lazy" decoding="async"><figcaption><small>Simulator</small>The course comes to them.</figcaption></figure>
       <figure class="c3 ap" data-depth=".2"><img src="https://images.unsplash.com/photo-1761839257349-037aea1d94de?auto=format&fit=crop&w=900&q=72" alt="Friends laughing together outdoors" loading="lazy" decoding="async"><figcaption><small>Groups</small>They come back with friends.</figcaption></figure>
       <figure class="c4 ap" data-depth=".06"><img src="https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fit=crop&w=900&q=72" alt="Golfer in a lit hitting bay" loading="lazy" decoding="async"><figcaption><small>Bays</small>Every bay is a booking.</figcaption></figure>
-      <figure class="c5 ap" data-depth=".28"><img src="https://images.unsplash.com/photo-1515358204547-8689c79d6991?auto=format&fit=crop&w=700&q=72" alt="Golf ball and driver on turf" loading="lazy" decoding="async"><figcaption><small>Detail</small>Premium, up close.</figcaption></figure>
+      <figure class="c5 ap" data-depth=".12"><img src="https://images.unsplash.com/photo-1515358204547-8689c79d6991?auto=format&fit=crop&w=700&q=72" alt="Golf ball and driver on turf" loading="lazy" decoding="async"><figcaption><small>Detail</small>Premium, up close.</figcaption></figure>
     </div>
-    <div class="sayso"><div class="k mk-lines"><span class="ln"><span>You’re selling</span></span><span class="ln"><i style="background-image:url(https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=1600&q=72)">a night out.</i></span></div><p class="rv">Growth comes from the people who come back: league players, members, and the company that books every bay for a team outing. The marketing has to bring them in, and the follow-up has to bring them back.</p></div>
+    <div class="sayso"><div class="k mk-lines"><span class="ln"><span>You’re selling</span></span><span class="ln"><i style="background-image:url(https://images.unsplash.com/photo-1791605070378-6a6a5429b08c?auto=format&fit=crop&w=1600&q=72)">a night out.</i></span></div><p class="rv">Growth comes from the people who come back: league players, members, and the company that books every bay for a team outing. The marketing has to bring them in, and the follow-up has to bring them back.</p></div>
   </div>
 </section>
 
@@ -1335,8 +1356,10 @@ if('IntersectionObserver' in window&&!reduce){
   rvs.forEach(el=>io.observe(el));
 }
 const inEls=$$('.ap,.mk-lines,#annot,#demo');
-if(reduce||!('IntersectionObserver' in window))inEls.forEach(e=>e.classList.add('in'));
-else{const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io2.unobserve(e.target);if(e.target.id==='demo')setTimeout(()=>placeWire(),60)}}),{rootMargin:'0px 0px -10% 0px',threshold:.06});inEls.forEach(e=>io2.observe(e))}
+/* position check, not IntersectionObserver: a fully clipped element never reports as intersecting */
+let inLeft=inEls.slice();
+function revealCheck(){if(!inLeft.length)return;const lim=innerHeight*.9;inLeft=inLeft.filter(e=>{const r=e.getBoundingClientRect();if(r.top<lim&&r.bottom>0&&(r.width||r.height)){e.classList.add('in');if(e.id==='demo')setTimeout(()=>placeWire(),60);return false}return true})}
+if(reduce)inEls.forEach(e=>e.classList.add('in'));
 
 /* ================= FX: scroll scene toolkit ================= */
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
@@ -1352,17 +1375,20 @@ const passP=el=>{const r=el.getBoundingClientRect();return clamp((innerHeight-r.
 const vis=new Map();
 const vio='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>vis.set(e.target,e.isIntersecting)),{rootMargin:'30% 0px 30% 0px'}):null;
 const watch=el=>{if(el){vis.set(el,true);vio&&vio.observe(el)}return el};
-const near=el=>vis.get(el)!==false;
+const near=el=>{const r=el.getBoundingClientRect();return r.bottom>-innerHeight*.5&&r.top<innerHeight*1.5};
 
 /* ================= 01 · hero: the shot, scrubbed by scroll ================= */
 const H={sec:watch($('#s-hero')),stage:$('#hero-stage'),bg:$('#hero-bg'),iris:$('#iris'),svg:$('#tracer'),path:$('#tr-path'),glow:$('#tr-glow'),ball:$('#tr-ball'),cup:$('#tr-cup'),yardEl:$('#s-hero .yard'),yard:$$('#s-hero .yard>div'),layers:[[$('.hero-k'),1.5],[$('.hero-h'),1],[$('.hero-p'),1.25],[$('.hero-cta'),1.4]],intro:0,ix:0,iy:0,ir:0,irisOpen:0};
-const HL=H.path.getTotalLength(),HEND=H.path.getPointAtLength(HL);
-[H.path,H.glow].forEach(p=>{p.style.strokeDasharray=HL;p.style.strokeDashoffset=HL});
+/* two trajectories: wide screens fly right of the copy; portrait screens stay inside the cropped frame */
+const SHOT={wide:'M 930 990 C 1000 300, 1250 170, 1390 610',tall:'M 690 1000 C 720 420, 930 250, 1010 600'};
+let HL=0,HEND={x:0,y:0},shotKey='';
+function setShot(){const k=innerWidth/innerHeight<1.05?'tall':'wide';if(k===shotKey)return;shotKey=k;[H.path,H.glow].forEach(p=>p.setAttribute('d',SHOT[k]));HL=H.path.getTotalLength();HEND=H.path.getPointAtLength(HL);H.cup.setAttribute('cx',HEND.x);H.cup.setAttribute('cy',HEND.y);[H.path,H.glow].forEach(p=>{p.style.strokeDasharray=HL;p.style.strokeDashoffset=HL})}
+setShot();
 const YARD_AT=[.2,.44,.68,.92];
 function drawTracer(t){const off=HL*(1-t);H.path.style.strokeDashoffset=off;H.glow.style.strokeDashoffset=off;
  const pt=H.path.getPointAtLength(HL*t);H.ball.setAttribute('cx',pt.x.toFixed(1));H.ball.setAttribute('cy',pt.y.toFixed(1));H.ball.setAttribute('r',(7-3.4*t).toFixed(2));
  H.yard.forEach((d,i)=>d.classList.toggle('lit',t>=YARD_AT[i]))}
-function irisGeom(){const m=H.svg.getScreenCTM();if(!m)return;const pt=H.svg.createSVGPoint();pt.x=HEND.x;pt.y=HEND.y;const sp=pt.matrixTransform(m),sr=H.stage.getBoundingClientRect();H.ix=sp.x-sr.left;H.iy=sp.y-sr.top;const w=sr.width,h=sr.height;H.ir=Math.hypot(Math.max(H.ix,w-H.ix),Math.max(H.iy,h-H.iy))+4}
+function irisGeom(){setShot();const m=H.svg.getScreenCTM();if(!m)return;const pt=H.svg.createSVGPoint();pt.x=HEND.x;pt.y=HEND.y;const sp=pt.matrixTransform(m),sr=H.stage.getBoundingClientRect();H.ix=sp.x-sr.left;H.iy=sp.y-sr.top;const w=sr.width,h=sr.height;H.ir=Math.hypot(Math.max(H.ix,w-H.ix),Math.max(H.iy,h-H.iy))+4}
 function heroStatic(){drawTracer(1);H.bg.style.transform='';H.layers.forEach(([el])=>{if(el){el.style.transform='';el.style.opacity=''}});H.iris.style.clipPath='';H.cup.style.opacity=0;H.yardEl.style.opacity='';H.irisOpen=0}
 function heroScene(){
  if(!motionOK()||!near(H.sec))return;
@@ -1373,9 +1399,9 @@ function heroScene(){
  const c=clamp((p-.04)/.5),f=clamp((p-.26)/.22);
  H.layers.forEach(([el,sp])=>{if(!el)return;el.style.transform=`translate3d(0,${(-c*16*sp).toFixed(2)}vh,0)`;el.style.opacity=(1-f).toFixed(3)});
  H.yardEl.style.opacity=(1-clamp((p-.66)/.1)).toFixed(3);
- const k=clamp((p-.58)/.14);H.cup.setAttribute('r',(4+k*30).toFixed(1));H.cup.style.opacity=k>0&&k<1?(1-k).toFixed(3):0;
- const ir=clamp((p-.7)/.24);H.irisOpen=ir;
- H.iris.style.clipPath=ir>0?`circle(${(ease(ir)*H.ir).toFixed(1)}px at ${H.ix.toFixed(1)}px ${H.iy.toFixed(1)}px)`:'circle(0 at 50% 50%)';
+ const k=clamp((p-.56)/.14);H.cup.setAttribute('r',(4+k*30).toFixed(1));H.cup.style.opacity=k>0&&k<1?(1-k).toFixed(3):0;
+ const ir=clamp((p-.68)/.32);H.irisOpen=ir;
+ H.iris.style.clipPath=ir>0?`circle(${(Math.pow(ir,1.35)*H.ir).toFixed(1)}px at ${H.ix.toFixed(1)}px ${H.iy.toFixed(1)}px)`:'circle(0 at 50% 50%)';
 }
 /* on load the ball leaves the tee and hangs in its climb until the visitor scrolls */
 function heroIntro(){if(reduce){heroStatic();return}const t0=performance.now()+700,D=1500;const step=t=>{const k=clamp((t-t0)/D);H.intro=ease(k);if(!isPres())heroScene();if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
@@ -1423,7 +1449,7 @@ function dgmScene(){if(!motionOK()||!near(DGM))return;const k=passP(DGM);ghost.s
 
 /* ================= 10 · close: the frame opens to full bleed ================= */
 const CLOSE=watch($('#s-close')),cbg=$('#close-bg');
-function closeScene(){if(!motionOK()||!near(CLOSE))return;const r=CLOSE.getBoundingClientRect(),k=clamp((innerHeight-r.top)/(innerHeight*.9)),u=1-ease(k);
+function closeScene(){if(!motionOK()||!near(CLOSE))return;const r=CLOSE.getBoundingClientRect(),k=clamp((innerHeight-r.top)/(innerHeight*.95)),u=1-k;
  cbg.style.clipPath=u>.001?`inset(${(u*14).toFixed(2)}% ${(u*10).toFixed(2)}% 0 ${(u*10).toFixed(2)}%)`:'';cbg.firstElementChild.style.transform=u>.001?`scale(${(1+u*.2).toFixed(4)})`:''}
 
 function fxStatic(){heroStatic();csScene();[...colFigs,serp,meta,ghost,dstack].forEach(el=>{if(el)el.style.transform=''});cbg.style.clipPath='';cbg.firstElementChild.style.transform=''}
@@ -1436,7 +1462,7 @@ const nights=$$('#hz-track .night'),hzN=$('#hz-n'),hzStick=$('.hz-stick');watch(
 function hzUpdate(){if(!hzOn()){track.style.transform='';hzStick.style.clipPath='';nights.forEach(n=>{n.classList.remove('on');n.firstElementChild.style.transform=''});return}
  if(!near(hz))return;
  const r=hz.getBoundingClientRect(),span=r.height-innerHeight;const p=Math.min(1,Math.max(0,-r.top/span));const max=track.scrollWidth-innerWidth;track.style.transform=`translate3d(${-p*max}px,0,0)`;hzBar.style.width=(p*100)+'%';
- const a=clamp(1-r.top/innerHeight),u=1-ease(a);hzStick.style.clipPath=u>.001?`inset(${(u*9).toFixed(2)}% ${(u*7).toFixed(2)}% 0 ${(u*7).toFixed(2)}%)`:'';
+ const u=clamp(r.top/innerHeight);hzStick.style.clipPath=u>.001?`inset(${(u*12).toFixed(2)}% ${(u*9).toFixed(2)}% 0 ${(u*9).toFixed(2)}%)`:'';
  let best=0,bd=1e9;const cx=innerWidth/2,off=-p*max;nights.forEach((n,i)=>{const L=n.offsetLeft+off,c=L+n.offsetWidth/2-cx;n.firstElementChild.style.transform=`translate3d(${(-c*.1).toFixed(1)}px,0,0) scale(1.18)`;const d=Math.abs(c);if(d<bd){bd=d;best=i}});
  nights.forEach((n,i)=>n.classList.toggle('on',i===best));hzN.textContent=pad(best+1)}
 
@@ -1551,7 +1577,7 @@ function pushThread(msgs){if(!J.lead||!J.lead.sms){if(!['discover','landing','fo
 function pushFeed(items){items.forEach(it=>{const fire=()=>{it.tm=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',second:'2-digit'}).replace(/\s?[AP]M/,'');J.feed.push(it);const f=$('#feed');if(f){f.insertAdjacentHTML('beforeend',feedLi(it));f.scrollTop=f.scrollHeight}};if(reduce){fire();return}const t=Date.now(),at=Math.max(J.fAt,t+250)+420;J.fAt=at;J.timers.push(setTimeout(fire,at-t))})}
 const feedLi=it=>`<li class="${it.k||''}"><span class="tm">${esc(it.tm||'')}</span><span class="ic">${it.k==='msg'?'✉':it.k==='sys'?'✓':'•'}</span><span>${esc(it.text)}</span><span class="tg">${it.k==='msg'?'Would send':'Simulated'}</span></li>`;
 
-function ingest(lead,silent){const sb=!silent&&$('#lp-form button[type=submit]');const fromR=sb?sb.getBoundingClientRect():null;clearTimers();J.lead=lead;J.pipe=0;J.lost=false;J.reviewed=false;J.thread=[{k:'time',t:'Today '+now()}];J.feed=[];
+function ingest(lead,silent){const sb=!silent&&$('#lp-form button[type=submit]');let fromR=null;if(sb){const br=sb.getBoundingClientRect(),sr=$('#scroller').getBoundingClientRect();fromR=br.top>=sr.top&&br.bottom<=sr.bottom?br:{left:sr.left+sr.width*.2,top:sr.top+sr.height*.55,width:sr.width*.6,height:40,bottom:sr.top+sr.height*.55+40}}clearTimers();J.lead=lead;J.pipe=0;J.lost=false;J.reviewed=false;J.thread=[{k:'time',t:'Today '+now()}];J.feed=[];
  const L=lead;const src=SOURCES[L.src||J.src];
  if(!silent){setStage('reply')}
  renderCRM(true);renderBoard(true);renderAuto();renderRep();
@@ -1659,7 +1685,7 @@ let raf=0;
 function onScroll(){if(pres)return;const y=scrollY;cur=currentFromScroll();setNow(cur);
  const nav=$('#nav');nav.classList.toggle('hide',y>lastY+4&&y>innerHeight*.5&&$('#menu').hidden);if(y<lastY-4)nav.classList.remove('hide');lastY=y;
  const h=document.documentElement.scrollHeight-innerHeight;$('#navprog').style.width=(h>0?y/h*100:0)+'%';
- hzUpdate();runScenes();
+ revealCheck();hzUpdate();runScenes();
  if(secs[cur].id==='s-hero'&&H.irisOpen>.5)nav.classList.add('solid')}
 addEventListener('scroll',()=>{if(raf)return;raf=requestAnimationFrame(()=>{raf=0;onScroll()})},{passive:true});
 addEventListener('resize',()=>{irisGeom();placeWire();hzUpdate();runScenes();if(pres)fitAll()});
