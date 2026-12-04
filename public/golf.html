@@ -8,7 +8,6 @@
 <meta name="theme-color" content="#0D1712">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200..600;1,9..144,300..500&family=Hanken+Grotesk:ital,wght@0,300..700;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -1066,6 +1065,12 @@ body.pres .wire{display:none}
 }
 @media (max-width:1000px){.l-gbp{margin:6px 12% 0 0}.l-page{margin:-28px 0 0 14%}}
 
+/* ---------- footage ---------- */
+#s-hero .bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+#s-hero .bg{background:#0A120E url(golf-media/hero-poster.jpg) 50% 50%/cover no-repeat}
+figure.ly video{width:100%;height:100%;object-fit:cover;display:block}
+.reel .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
 </style>
 </head>
 <body>
@@ -1089,7 +1094,7 @@ body.pres .wire{display:none}
 <!-- 01 · HERO -->
 <section class="sec" id="s-hero" data-title="Fill the Bays">
  <div class="hero-stage" id="hero-stage">
-  <div class="bg" id="hero-bg"><img src="https://images.unsplash.com/photo-1709525617237-778500c895a8?auto=format&fit=crop&w=2000&q=72" srcset="https://images.unsplash.com/photo-1709525617237-778500c895a8?auto=format&fit=crop&w=960&q=72 960w, https://images.unsplash.com/photo-1709525617237-778500c895a8?auto=format&fit=crop&w=1440&q=72 1440w, https://images.unsplash.com/photo-1709525617237-778500c895a8?auto=format&fit=crop&w=2000&q=72 2000w, https://images.unsplash.com/photo-1709525617237-778500c895a8?auto=format&fit=crop&w=2800&q=72 2800w" sizes="100vw" alt="Sunset over a golf course fairway" fetchpriority="high" decoding="async"></div>
+  <div class="bg" id="hero-bg"><video id="hero-vid" autoplay muted loop playsinline preload="auto" poster="golf-media/hero-poster.jpg" aria-label="Aerial footage of a coastal golf course"><source src="golf-media/hero-aerial.mp4" type="video/mp4"></video></div>
   <div class="shade" id="hero-shade"></div>
   <svg class="tracer" id="tracer" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
    <path id="tr-glow" d="M 600 960 C 680 300, 1060 190, 1230 640"/>
@@ -1111,7 +1116,7 @@ body.pres .wire{display:none}
   </div>
   <div class="iris" id="iris" aria-hidden="true"></div>
   <span class="cue" aria-hidden="true"></span>
-  <span class="credit">Golf photography · Unsplash</span>
+  <span class="credit">Footage · Daily Grind Media</span>
  </div>
 </section>
 
@@ -1130,13 +1135,13 @@ body.pres .wire{display:none}
     </div>
     <p class="src-line">Sources: National Golf Foundation participation reports (2025–2026) · NGF, The Golf Simulator Opportunity (2025)</p>
     <div class="collage" id="collage">
-      <figure class="c1 ap" data-depth="-.05"><img src="https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=1400&q=72" srcset="https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=700&q=72 700w, https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=1000&q=72 1000w, https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=1400&q=72 1400w" sizes="(max-width:820px) 92vw, 56vw" alt="Guest swinging in a golf lounge bay with a bar behind" loading="lazy" decoding="async"><figcaption><small>Golf lounge</small>A night out first, golf second.</figcaption></figure>
-      <figure class="c2 ap" data-depth=".1"><img src="https://images.unsplash.com/photo-1762952078331-a680492cffe3?auto=format&fit=crop&w=900&q=72" alt="Golf simulator screen in a lounge room" loading="lazy" decoding="async"><figcaption><small>Simulator</small>The course comes to them.</figcaption></figure>
-      <figure class="c3 ap" data-depth=".2"><img src="https://images.unsplash.com/photo-1761839257349-037aea1d94de?auto=format&fit=crop&w=900&q=72" alt="Friends laughing together outdoors" loading="lazy" decoding="async"><figcaption><small>Groups</small>They come back with friends.</figcaption></figure>
-      <figure class="c4 ap" data-depth=".06"><img src="https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fit=crop&w=900&q=72" alt="Golfer in a lit hitting bay" loading="lazy" decoding="async"><figcaption><small>Bays</small>Every bay is a booking.</figcaption></figure>
-      <figure class="c5 ap" data-depth=".12"><img src="https://images.unsplash.com/photo-1515358204547-8689c79d6991?auto=format&fit=crop&w=700&q=72" alt="Golf ball and driver on turf" loading="lazy" decoding="async"><figcaption><small>Detail</small>Premium, up close.</figcaption></figure>
+      <figure class="c1 ap" data-depth="-.05"><img src="golf-media/stock/golfBar-1400.webp" srcset="golf-media/stock/golfBar-700.webp 700w, golf-media/stock/golfBar-1000.webp 1000w, golf-media/stock/golfBar-1400.webp 1400w" sizes="(max-width:820px) 92vw, 56vw" alt="Guest swinging in a golf lounge bay with a bar behind" loading="lazy" decoding="async"><figcaption><small>Golf lounge</small>A night out first, golf second.</figcaption></figure>
+      <figure class="c2 ap" data-depth=".1"><img src="golf-media/stock/simRoom-900.webp" alt="Golf simulator screen in a lounge room" loading="lazy" decoding="async"><figcaption><small>Simulator</small>The course comes to them.</figcaption></figure>
+      <figure class="c3 ap" data-depth=".2"><img src="golf-media/stock/friends3-900.webp" alt="Friends laughing together outdoors" loading="lazy" decoding="async"><figcaption><small>Groups</small>They come back with friends.</figcaption></figure>
+      <figure class="c4 ap" data-depth=".06"><img src="golf-media/stock/bayNight-900.webp" alt="Golfer in a lit hitting bay at night" loading="lazy" decoding="async"><figcaption><small>Bays</small>Every bay is a booking.</figcaption></figure>
+      <figure class="c5 ap" data-depth=".12"><img src="golf-media/stock/ballDriver-700.webp" alt="Golf ball and driver on turf" loading="lazy" decoding="async"><figcaption><small>Detail</small>Premium, up close.</figcaption></figure>
     </div>
-    <div class="sayso"><div class="k mk-lines"><span class="ln"><span>You’re selling</span></span><span class="ln"><i style="background-image:url(https://images.unsplash.com/photo-1791605070378-6a6a5429b08c?auto=format&fit=crop&w=1600&q=72)">a night out.</i></span></div><p class="rv">Growth comes from the people who come back: league players, members, and the company that books every bay for a team outing. The marketing has to bring them in, and the follow-up has to bring them back.</p></div>
+    <div class="sayso"><div class="k mk-lines"><span class="ln"><span>You’re selling</span></span><span class="ln"><i style="background-image:url(golf-media/stock/floodA-1600.webp)">a night out.</i></span></div><p class="rv">Growth comes from the people who come back: league players, members, and the company that books every bay for a team outing. The marketing has to bring them in, and the follow-up has to bring them back.</p></div>
   </div>
 </section>
 
@@ -1146,12 +1151,12 @@ body.pres .wire{display:none}
     <div class="hz-stick">
       <div class="wrap hz-head"><div><span class="ey" style="color:var(--on-dark-soft)"><b style="color:var(--gold)">03</b>What fills the bays</span><h2 class="h2" style="margin-top:18px">Six reasons to come in. <b>One system behind all of them.</b></h2></div><p class="lede">Scroll through the nights that pay the rent. For each one we make the content, and we build the follow-up that brings people back.</p></div>
       <div class="hz-track" id="hz-track">
-        <article class="night"><img src="https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fit=crop&w=1200&q=72" alt="" loading="lazy"><div class="c"><span class="no">01 · Weekly</span><h3>League <i>nights</i></h3><p>The most dependable revenue in the building. Full bays, the same faces every week.</p><span class="we">We make: league recap reels · standings posts · sign-up page</span></div></article>
-        <article class="night"><img src="https://images.unsplash.com/photo-1629673120178-53a664eec9e8?auto=format&fit=crop&w=1200&q=72" alt="" loading="lazy"><div class="c"><span class="no">02 · High ticket</span><h3>Corporate <i>outings</i></h3><p>One booking fills every bay on a Tuesday afternoon, and introduces you to a dozen new players.</p><span class="we">We make: event film · group package page · employer outreach</span></div></article>
-        <article class="night"><img src="https://images.unsplash.com/photo-1588377630442-13222a602fca?auto=format&fit=crop&w=1200&q=72" alt="" loading="lazy"><div class="c"><span class="no">03 · Weekends</span><h3>Date <i>nights</i></h3><p>No dress code, no pace of play, a drink in hand. The easiest first visit there is.</p><span class="we">We make: lifestyle reels · Google photos · booking ads</span></div></article>
-        <article class="night"><img src="https://images.unsplash.com/photo-1770230901477-5e90b1c67be1?auto=format&fit=crop&w=1200&q=72" alt="" loading="lazy"><div class="c"><span class="no">04 · Groups</span><h3>Birthdays <i>&amp; groups</i></h3><p>Every group of eight is eight people who now know where you are.</p><span class="we">We make: group page · inquiry follow-up · review requests</span></div></article>
-        <article class="night"><img src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?auto=format&fit=crop&w=1200&q=72" alt="" loading="lazy"><div class="c"><span class="no">05 · Year-round</span><h3>Lessons <i>&amp; fitting</i></h3><p>Coaches and launch monitors turn curious beginners into regulars who track their numbers.</p><span class="we">We make: coach spotlights · before/after clips · lesson booking</span></div></article>
-        <article class="night"><img src="https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=1200&q=72" alt="" loading="lazy"><div class="c"><span class="no">06 · Recurring</span><h3><i>Members</i></h3><p>Monthly revenue you can count on. The follow-up invites regulars in at the right moment.</p><span class="we">We make: member offer · visit-based invites · perks content</span></div></article>
+        <article class="night"><img src="golf-media/stock/bayNight-1200.webp" alt="" loading="lazy"><div class="c"><span class="no">01 · Weekly</span><h3>League <i>nights</i></h3><p>The most dependable revenue in the building. Full bays, the same faces every week.</p><span class="we">We make: league recap reels · standings posts · sign-up page</span></div></article>
+        <article class="night"><img src="golf-media/stock/toast-1200.webp" alt="" loading="lazy"><div class="c"><span class="no">02 · High ticket</span><h3>Corporate <i>outings</i></h3><p>One booking fills every bay on a Tuesday afternoon, and introduces you to a dozen new players.</p><span class="we">We make: event film · group package page · employer outreach</span></div></article>
+        <article class="night"><img src="golf-media/stock/coupleDusk-1200.webp" alt="" loading="lazy"><div class="c"><span class="no">03 · Weekends</span><h3>Date <i>nights</i></h3><p>No dress code, no pace of play, a drink in hand. The easiest first visit there is.</p><span class="we">We make: lifestyle reels · Google photos · booking ads</span></div></article>
+        <article class="night"><img src="golf-media/stock/friendsDrinks-1200.webp" alt="" loading="lazy"><div class="c"><span class="no">04 · Groups</span><h3>Birthdays <i>&amp; groups</i></h3><p>Every group of eight is eight people who now know where you are.</p><span class="we">We make: group page · inquiry follow-up · review requests</span></div></article>
+        <article class="night"><img src="golf-media/swing-group.jpg" alt="" loading="lazy"><div class="c"><span class="no">05 · Year-round</span><h3>Lessons <i>&amp; fitting</i></h3><p>Coaches and launch monitors turn curious beginners into regulars who track their numbers.</p><span class="we">We make: coach spotlights · before/after clips · lesson booking</span></div></article>
+        <article class="night"><img src="golf-media/stock/golfBar-1200.webp" alt="" loading="lazy"><div class="c"><span class="no">06 · Recurring</span><h3><i>Members</i></h3><p>Monthly revenue you can count on. The follow-up invites regulars in at the right moment.</p><span class="we">We make: member offer · visit-based invites · perks content</span></div></article>
       </div>
       <div class="hz-foot" aria-hidden="true"><span class="hz-count"><b id="hz-n">01</b> / 06</span><div class="hz-bar"><i id="hz-bar"></i></div></div>
     </div>
@@ -1167,14 +1172,14 @@ body.pres .wire{display:none}
       <div class="serp" aria-label="Google search concept">
         <div class="serp-top"><span class="g">Google</span><div class="q">indoor golf near me with bar</div></div>
         <div class="serp-b">
-          <div class="gad"><div><div class="sp">Sponsored</div><div class="u"><span class="fv">YV</span><span><b style="color:#202124;font-weight:500">Your Venue · Indoor Golf &amp; Lounge</b><br>yourvenue.com › groups</span></div><h5>Private Golf Bays, Leagues &amp; Team Nights | Your Venue</h5><p class="d">TrackMan bays, a full bar and coaches on hand. Book a bay for two or every bay for your team. Leagues for all levels.</p><div class="sl"><span>Book a Bay</span><span>Team Events</span><span>Join a League</span><span>Memberships</span></div></div><div class="th"><img src="https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=400&q=72" alt="" loading="lazy"></div></div>
+          <div class="gad"><div><div class="sp">Sponsored</div><div class="u"><span class="fv">YV</span><span><b style="color:#202124;font-weight:500">Your Venue · Indoor Golf &amp; Lounge</b><br>yourvenue.com › groups</span></div><h5>Private Golf Bays, Leagues &amp; Team Nights | Your Venue</h5><p class="d">TrackMan bays, a full bar and coaches on hand. Book a bay for two or every bay for your team. Leagues for all levels.</p><div class="sl"><span>Book a Bay</span><span>Team Events</span><span>Join a League</span><span>Memberships</span></div></div><div class="th"><img src="golf-media/stock/golfBar-400.webp" alt="" loading="lazy"></div></div>
           <div class="lpk"><div class="mp"></div><div><b>Your Venue</b><div class="d">4.9 ★★★★★ (example) · Indoor golf · Open until 11 PM</div><div class="d">Book online · Directions · Call</div></div></div>
           <div class="org"><i style="width:34%"></i><i style="width:86%"></i><i style="width:70%"></i></div>
         </div>
       </div>
       <div class="meta-ad" aria-label="Instagram concept ad">
         <div class="meta-h"><span class="fv">YV</span><div><b>yourvenue</b><small>Sponsored</small></div></div>
-        <div class="meta-img"><img src="https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fit=crop&w=900&q=72" alt="" loading="lazy"><div class="ov">Thursday league. <i>All levels welcome.</i></div></div>
+        <div class="meta-img"><img src="golf-media/stock/rangeBays-900.webp" alt="" loading="lazy"><div class="ov">Thursday league. <i>All levels welcome.</i></div></div>
         <div class="meta-cta"><div><small style="color:#65676b">yourvenue.com</small><b>Grab a league spot</b></div><span class="bf">Sign up</span></div>
       </div>
     </div>
@@ -1262,14 +1267,14 @@ body.pres .wire{display:none}
       </div>
       <div class="cs-media" id="cs-media">
         
-        <figure class="ly l-film" data-s="1"><img src="https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=1400&q=72" srcset="https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=700&q=72 700w, https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=1000&q=72 1000w, https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fit=crop&w=1400&q=72 1400w" sizes="(max-width:1000px) 90vw, 44vw" alt="Golf lounge bay at night" loading="lazy" decoding="async"><figcaption>Hero film<b>The venue at its best</b></figcaption></figure>
-        <figure class="ly l-aerial" data-s="1"><img src="https://images.unsplash.com/photo-1742498626135-67a7d3501eff?auto=format&fit=crop&w=900&q=72" alt="Aerial view of a golf course" loading="lazy" decoding="async"><figcaption>Aerial · FAA-certified<b>Drone for courses &amp; venues</b></figcaption></figure>
-        <figure class="ly l-event" data-s="1"><img src="https://images.unsplash.com/photo-1629673120178-53a664eec9e8?auto=format&fit=crop&w=800&q=72" alt="Group raising a toast" loading="lazy" decoding="async"><figcaption>Event recap<b>Corporate nights</b></figcaption></figure>
-        <figure class="ly l-life" data-s="1"><img src="https://images.unsplash.com/photo-1593282153762-a41e3cceb06c?auto=format&fit=crop&w=700&q=72" alt="Golfer at sunset" loading="lazy" decoding="async"><figcaption>Lifestyle<b>Golf, after work</b></figcaption></figure>
-        <div class="ly l-reel" data-s="2"><div class="reel"><div class="ph"><img src="https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fit=crop&w=500&q=72" alt=""><img src="https://images.unsplash.com/photo-1770230901477-5e90b1c67be1?auto=format&fit=crop&w=500&q=72" alt=""><img src="https://images.unsplash.com/photo-1562204320-31975a5e09ce?auto=format&fit=crop&w=500&q=72" alt=""><span>League night, in 20 seconds.</span></div></div></div>
-        <figure class="ly l-photo" data-s="3"><img src="https://images.unsplash.com/photo-1621005570352-6418df03796b?auto=format&fit=crop&w=600&q=72" alt="Putter and ball on the green" loading="lazy" decoding="async"><figcaption>Photography<b>Details for Google</b></figcaption></figure>
-        <div class="ly l-gbp" data-s="3"><div class="gbp-h"><span class="fv">YV</span><div><b>Your Venue · Indoor Golf &amp; Lounge</b><small>4.9 ★★★★★ (example) · Indoor golf · Open until 11 PM</small></div></div><div class="gbp-ph"><img src="https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fit=crop&w=300&q=72" alt=""><img src="https://images.unsplash.com/photo-1621005570352-6418df03796b?auto=format&fit=crop&w=300&q=72" alt=""><img src="https://images.unsplash.com/photo-1770230901477-5e90b1c67be1?auto=format&fit=crop&w=300&q=72" alt=""></div><div class="gbp-a"><span>Book online</span><span>Directions</span><span>Call</span></div></div>
-        <div class="ly l-page" data-s="4"><div class="pg-nav"><span class="vlogo"><b>YOUR VENUE</b><small>Indoor golf &amp; lounge</small></span><span class="pg-b">Plan a night</span></div><div class="pg-hero"><img src="https://images.unsplash.com/photo-1770230901477-5e90b1c67be1?auto=format&fit=crop&w=700&q=72" alt="" loading="lazy" decoding="async"><div><small>Indoor golf · Full bar · Open late</small><b>Bays, drinks and <i>room for your crew.</i></b><span class="pg-b">Plan a group night</span></div></div></div>
+        <figure class="ly l-film" data-s="1"><video class="lyv" muted loop playsinline preload="none" poster="golf-media/swings-poster.jpg" aria-label="Golf swing footage by Daily Grind Media"><source src="golf-media/swings.mp4" type="video/mp4"></video><figcaption>Hero film<b>The venue at its best</b></figcaption></figure>
+        <figure class="ly l-aerial" data-s="1"><video class="lyv" muted loop playsinline preload="none" poster="golf-media/aerial-fairway-poster.jpg" aria-label="Drone footage over a fairway"><source src="golf-media/aerial-fairway.mp4" type="video/mp4"></video><figcaption>Aerial · FAA-certified<b>Drone for courses &amp; venues</b></figcaption></figure>
+        <figure class="ly l-event" data-s="1"><img src="golf-media/stock/toast-800.webp" alt="Group raising a toast" loading="lazy" decoding="async"><figcaption>Event recap<b>Corporate nights</b></figcaption></figure>
+        <figure class="ly l-life" data-s="1"><img src="golf-media/stock/lowSun-700.webp" alt="Golfer at sunset" loading="lazy" decoding="async"><figcaption>Lifestyle<b>Golf, after work</b></figcaption></figure>
+        <div class="ly l-reel" data-s="2"><div class="reel"><div class="ph"><video class="lyv" muted loop playsinline preload="none" poster="golf-media/reel-poster.jpg" aria-label="Vertical golf reel"><source src="golf-media/reel.mp4" type="video/mp4"></video><span>League night, in 20 seconds.</span></div></div></div>
+        <figure class="ly l-photo" data-s="3"><img src="golf-media/stock/putter-600.webp" alt="Putter and ball on the green" loading="lazy" decoding="async"><figcaption>Photography<b>Details for Google</b></figcaption></figure>
+        <div class="ly l-gbp" data-s="3"><div class="gbp-h"><span class="fv">YV</span><div><b>Your Venue · Indoor Golf &amp; Lounge</b><small>4.9 ★★★★★ (example) · Indoor golf · Open until 11 PM</small></div></div><div class="gbp-ph"><img src="golf-media/stock/rangeBays-300.webp" alt=""><img src="golf-media/stock/putter-300.webp" alt=""><img src="golf-media/stock/friendsDrinks-300.webp" alt=""></div><div class="gbp-a"><span>Book online</span><span>Directions</span><span>Call</span></div></div>
+        <div class="ly l-page" data-s="4"><div class="pg-nav"><span class="vlogo"><b>YOUR VENUE</b><small>Indoor golf &amp; lounge</small></span><span class="pg-b">Plan a night</span></div><div class="pg-hero"><img src="golf-media/stock/friendsDrinks-700.webp" alt="" loading="lazy" decoding="async"><div><small>Indoor golf · Full bar · Open late</small><b>Bays, drinks and <i>room for your crew.</i></b><span class="pg-b">Plan a group night</span></div></div></div>
         <span class="cs-tag">Concept · sample venue</span>
       </div>
     </div>
@@ -1283,7 +1288,7 @@ body.pres .wire{display:none}
   <div class="ghost-type" id="ghost" aria-hidden="true"><span>Daily Grind Media</span></div>
   <div class="wrap">
     <div class="why">
-      <div class="pic" id="dgm-pic"><img class="ap" src="https://dailygrindmediapro.com/images/team-portrait.jpg" decoding="async" alt="The Daily Grind Media team" loading="lazy"><figcaption>The DGM team · Del Mar</figcaption><figure class="stack ap" id="dgm-stack"><img src="https://dailygrindmediapro.com/images/team/walter.jpg" alt="Walter, Daily Grind Media" loading="lazy"></figure></div>
+      <div class="pic" id="dgm-pic"><img class="ap" src="golf-media/stock/team-portrait.jpg" decoding="async" alt="The Daily Grind Media team" loading="lazy"><figcaption>The DGM team · Del Mar</figcaption><figure class="stack ap" id="dgm-stack"><img src="golf-media/stock/walter.jpg" alt="Walter, Daily Grind Media" loading="lazy"></figure></div>
       <div>
         <span class="ey rv" style="color:var(--on-dark-soft)"><b style="color:var(--gold)">08</b>Why Daily Grind Media</span>
         <h2 class="h2 split" style="margin-top:18px">One local team. <b>Content and the system behind it.</b></h2>
@@ -1312,7 +1317,7 @@ body.pres .wire{display:none}
 
 <!-- 10 · CLOSE -->
 <section class="sec" id="s-close" data-title="Next steps">
-  <div class="bg" id="close-bg"><img src="https://images.unsplash.com/photo-1791605070378-6a6a5429b08c?auto=format&fit=crop&w=2000&q=72" srcset="https://images.unsplash.com/photo-1791605070378-6a6a5429b08c?auto=format&fit=crop&w=960&q=72 960w, https://images.unsplash.com/photo-1791605070378-6a6a5429b08c?auto=format&fit=crop&w=1440&q=72 1440w, https://images.unsplash.com/photo-1791605070378-6a6a5429b08c?auto=format&fit=crop&w=2000&q=72 2000w, https://images.unsplash.com/photo-1791605070378-6a6a5429b08c?auto=format&fit=crop&w=2600&q=72 2600w" sizes="100vw" alt="Driving range floodlights at night" loading="lazy" decoding="async"></div>
+  <div class="bg" id="close-bg"><img src="golf-media/stock/floodA-2000.webp" srcset="golf-media/stock/floodA-960.webp 960w, golf-media/stock/floodA-1440.webp 1440w, golf-media/stock/floodA-2000.webp 2000w, golf-media/stock/floodA-2600.webp 2600w" sizes="100vw" alt="Driving range floodlights at night" loading="lazy" decoding="async"></div>
   <div class="wrap">
     <span class="ey" style="color:rgba(255,255,255,.75)"><b style="color:var(--gold)">10</b>Next steps</span>
     <h2 class="close-h mk-lines"><span class="ln"><span>Let’s fill</span></span><span class="ln"><b>the bays.</b></span></h2>
@@ -1325,7 +1330,7 @@ body.pres .wire{display:none}
       <div class="ct"><b>Lo Anderson · Daily Grind Media</b><span id="c-email">lo@dailygrindmediapro.com</span><span>dailygrindmediapro.com · Del Mar, California</span></div>
       <a class="btn" id="c-cta" href="mailto:lo@dailygrindmediapro.com?subject=Fill%20the%20Bays">Book a walkthrough →</a>
     </div>
-    <p class="disc">Phone screens, ads, texts, CRM records and pipelines on this page are concepts for a sample venue, not live systems or real results. “Your Venue” stands in for each venue’s own name and details. Industry figures: National Golf Foundation. Golf photography from Unsplash; team and work photography by Daily Grind Media.</p>
+    <p class="disc">Phone screens, ads, texts, CRM records and pipelines on this page are concepts for a sample venue, not live systems or real results. “Your Venue” stands in for each venue’s own name and details. Industry figures: National Golf Foundation. Golf footage, team and work photography by Daily Grind Media; venue and lifestyle photography from Unsplash.</p>
   </div>
 </section>
 </main>
@@ -1340,8 +1345,8 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.query
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2800)}
-const U=(id,w)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=72`;
-const IMG={"heroSil": "photo-1505794718076-13e166c01a33", "floodA": "photo-1791605070378-6a6a5429b08c", "floodB": "photo-1791605070369-db524fe54633", "ball2": "photo-1653515906303-702e303ffded", "driverSun": "photo-1708906440951-ea706a9c7423", "coupleDusk": "photo-1588377630442-13222a602fca", "golfBar": "photo-1739203679688-1ac1eb2fe284", "bar": "photo-1733776720865-6fac20312933", "friendsDrinks": "photo-1770230901477-5e90b1c67be1", "friends3": "photo-1761839257349-037aea1d94de", "rangeBays": "photo-1578510933691-7e3ac75257c1", "simRoom": "photo-1762952078331-a680492cffe3", "sunCourse": "photo-1709525617248-973a183f4e64", "sunCourse2": "photo-1709525617237-778500c895a8", "lowSun": "photo-1593282153762-a41e3cceb06c", "aerial1": "photo-1742498626135-67a7d3501eff", "aerial2": "photo-1605144884374-ecbb643615f6", "aerial3": "photo-1776723670896-4c8d9e7055ab", "ballTee": "photo-1562204320-31975a5e09ce", "ballDriver": "photo-1515358204547-8689c79d6991", "macro": "photo-1653515906212-ba8bd8ab6000", "toast": "photo-1629673120178-53a664eec9e8", "tent": "photo-1785016680808-43fdd6b38c79", "cup": "photo-1587174486073-ae5e5cff23aa", "putter": "photo-1621005570352-6418df03796b", "swingSun": "photo-1696104470342-b1ed3afe8381", "swing8": "photo-1535131749006-b7f58c99034b"};
+const U=(k,w)=>`golf-media/stock/${k}-${w}.webp`;
+const IMG={"heroSil": "heroSil", "floodA": "floodA", "floodB": "floodB", "ball2": "ball2", "driverSun": "driverSun", "coupleDusk": "coupleDusk", "golfBar": "golfBar", "bar": "bar", "friendsDrinks": "friendsDrinks", "friends3": "friends3", "rangeBays": "rangeBays", "simRoom": "simRoom", "sunCourse": "sunCourse", "sunCourse2": "sunCourse2", "lowSun": "lowSun", "aerial1": "aerial1", "aerial2": "aerial2", "aerial3": "aerial3", "ballTee": "ballTee", "ballDriver": "ballDriver", "macro": "macro", "toast": "toast", "tent": "tent", "cup": "cup", "putter": "putter", "swingSun": "swingSun", "swing8": "swing8", "rangeTier": "rangeTier", "bayIndoor": "bayIndoor", "bayNet": "bayNet", "bayNight": "bayNight"};
 
 /* =====================================================================
    OFFER — edit tiers, add-ons, terms and contact here.
@@ -1383,6 +1388,15 @@ const inEls=$$('.ap,.mk-lines,#annot,#demo');
 let inLeft=inEls.slice();
 function revealCheck(){if(!inLeft.length)return;const lim=innerHeight*.9;inLeft=inLeft.filter(e=>{const r=e.getBoundingClientRect();if(r.top<lim&&r.bottom>0&&(r.width||r.height)){e.classList.add('in');if(e.id==='demo')setTimeout(()=>placeWire(),60);return false}return true})}
 if(reduce)inEls.forEach(e=>e.classList.add('in'));
+
+/* ================= footage: play only while visible ================= */
+const vids=$$('#hero-vid,.lyv');
+if(reduce){vids.forEach(v=>{v.removeAttribute('autoplay');v.pause()})}
+else if('IntersectionObserver' in window){
+ /* observe unclipped parents: a fully clipped element never reports as visible */
+ const groups=new Map();vids.forEach(v=>{const host=v.closest('#hero-stage,#cs-media')||v;if(!groups.has(host))groups.set(host,[]);groups.get(host).push(v)});
+ const vo=new IntersectionObserver(es=>es.forEach(e=>(groups.get(e.target)||[]).forEach(v=>{if(e.isIntersecting){if(v.preload==='none')v.preload='auto';const pr=v.play();pr&&pr.catch(()=>{})}else v.pause()})),{rootMargin:'200px 0px'});
+ groups.forEach((_,h)=>vo.observe(h))}
 
 /* ================= FX: scroll scene toolkit ================= */
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
@@ -1458,7 +1472,7 @@ function csApply(p,final){
  const step=p>=STEP_AT[3]?4:p>=STEP_AT[2]?3:p>=STEP_AT[1]?2:1;
  CS.lys.forEach(ly=>{const key=ly.classList[1],fx=CS_FX[key];if(!fx)return;const e=final?1:ease(clamp((p-fx[0])/fx[1])),v=fx[2](e);
   ly.style.clipPath=v.clip&&e<1?v.clip:'';ly.style.transform=v.tf&&e<1?v.tf:'';ly.style.opacity=v.op!=null&&e<1?v.op.toFixed(3):'';
-  if(v.img){const im=ly.querySelector('img');if(im)im.style.transform=e<1?`scale(${v.img.toFixed(4)})`:''}
+  if(v.img){const im=ly.querySelector('img,video');if(im)im.style.transform=e<1?`scale(${v.img.toFixed(4)})`:''}
   ly.style.setProperty('--dim',!final&&+ly.dataset.s<step?'.32':'0')});
  CS.lis.forEach(li=>{const s=+li.dataset.step;li.classList.toggle('on',final||s<=step);li.classList.toggle('cur',!final&&s===step);
   const a=STEP_AT[s-1],b=s<4?STEP_AT[s]:.92;li.style.setProperty('--f',final?0:clamp((p-a)/(b-a)).toFixed(3))})}
@@ -1529,7 +1543,7 @@ function viewLanding(){return`<div class="lp" data-view="lp"><div class="lp-nav"
   <button data-pick="Team outing"><img src="${U(IMG.toast,400)}" alt=""><span>Team outings<small>All bays · packages</small></span></button>
   <button data-pick="League sign-up"><img src="${U(IMG.rangeBays,400)}" alt=""><span>Leagues<small>Thursdays · all levels</small></span></button>
   <button data-pick="Birthday or celebration"><img src="${U(IMG.friendsDrinks,400)}" alt=""><span>Celebrations<small>Birthdays · parties</small></span></button>
-  <button data-pick="Lessons or fitting"><img src="${U(IMG.swing8,400)}" alt=""><span>Lessons<small>Coaches · fitting</small></span></button></div></div>
+  <button data-pick="Lessons or fitting"><img src="${U(IMG.bayNet,400)}" alt=""><span>Lessons<small>Coaches · fitting</small></span></button></div></div>
  <div class="lp-sec"><div class="lp-ey">How group nights work</div><div class="lp-opts"><div><span>01</span><div><b>Tell us the date</b>And roughly how many are coming.</div></div><div><span>02</span><div><b>Get your packages</b>Bays, food and drinks, by text.</div></div><div><span>03</span><div><b>Lock it in</b>A deposit holds your bays.</div></div><div><span>04</span><div><b>Play</b>A coach gets first-timers swinging.</div></div></div></div>
  <form class="lp-form" id="lp-form" novalidate>
   <div style="display:grid;gap:10px"><div class="lp-ey">Plan a group night</div><h2>Tell us about <i>your group.</i></h2><p>We’ll text you bay options and packages. Sample guest prefilled.</p><div class="demo-note">● Demo · nothing is sent or stored</div></div>
