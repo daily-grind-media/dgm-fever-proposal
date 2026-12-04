@@ -52,10 +52,6 @@
 "url": "https://images.unsplash.com/photo-1770230901477-5e90b1c67be1?auto=format&fm=webp&fit=crop&w=400&q=72"
 },
 {
-"file": "friendsDrinks-700.webp",
-"url": "https://images.unsplash.com/photo-1770230901477-5e90b1c67be1?auto=format&fm=webp&fit=crop&w=700&q=72"
-},
-{
 "file": "friendsDrinks-1200.webp",
 "url": "https://images.unsplash.com/photo-1770230901477-5e90b1c67be1?auto=format&fm=webp&fit=crop&w=1200&q=72"
 },
@@ -70,6 +66,10 @@
 {
 "file": "golfBar-800.webp",
 "url": "https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fm=webp&fit=crop&w=800&q=72"
+},
+{
+"file": "golfBar-900.webp",
+"url": "https://images.unsplash.com/photo-1739203679688-1ac1eb2fe284?auto=format&fm=webp&fit=crop&w=900&q=72"
 },
 {
 "file": "golfBar-1000.webp",
@@ -96,20 +96,20 @@
 "url": "https://images.unsplash.com/photo-1621005570352-6418df03796b?auto=format&fm=webp&fit=crop&w=600&q=72"
 },
 {
-"file": "rangeBays-300.webp",
-"url": "https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fm=webp&fit=crop&w=300&q=72"
+"file": "rangeAction-300.jpg",
+"url": "https://images.pexels.com/photos/13710428/pexels-photo-13710428.jpeg?auto=compress&cs=tinysrgb&w=300"
 },
 {
-"file": "rangeBays-400.webp",
-"url": "https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fm=webp&fit=crop&w=400&q=72"
+"file": "rangeAction-400.jpg",
+"url": "https://images.pexels.com/photos/13710428/pexels-photo-13710428.jpeg?auto=compress&cs=tinysrgb&w=400"
 },
 {
-"file": "rangeBays-700.webp",
-"url": "https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fm=webp&fit=crop&w=700&q=72"
+"file": "rangeAction-700.jpg",
+"url": "https://images.pexels.com/photos/13710428/pexels-photo-13710428.jpeg?auto=compress&cs=tinysrgb&w=700"
 },
 {
-"file": "rangeBays-900.webp",
-"url": "https://images.unsplash.com/photo-1578510933691-7e3ac75257c1?auto=format&fm=webp&fit=crop&w=900&q=72"
+"file": "rangeAction-900.jpg",
+"url": "https://images.pexels.com/photos/13710428/pexels-photo-13710428.jpeg?auto=compress&cs=tinysrgb&w=900"
 },
 {
 "file": "simRoom-900.webp",

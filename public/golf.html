@@ -1072,6 +1072,10 @@ figure.ly video{width:100%;height:100%;object-fit:cover;display:block}
 .reel .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #s-hero .shade{background:linear-gradient(90deg,rgba(5,8,10,.8) 0%,rgba(5,8,10,.5) 45%,rgba(5,8,10,.12) 78%),linear-gradient(180deg,rgba(5,8,10,.55) 0%,rgba(5,8,10,.2) 30%,rgba(8,14,11,.5) 62%,rgba(8,14,11,.9) 86%,#0A120E 100%)}
 @media (max-width:820px){#s-hero .shade{background:linear-gradient(180deg,rgba(5,8,10,.7) 0%,rgba(5,8,10,.55) 45%,rgba(8,14,11,.85) 75%,#0A120E 100%)}}
+img[src*="rangeAction"]{object-position:60% 45%}
+.pg-hero{min-height:0;aspect-ratio:16/9}
+.pg-hero img{object-position:45% 38%}
+@media (min-width:1001px){.pg-hero{aspect-ratio:16/10}}
 
 </style>
 </head>
@@ -1181,7 +1185,7 @@ figure.ly video{width:100%;height:100%;object-fit:cover;display:block}
       </div>
       <div class="meta-ad" aria-label="Instagram concept ad">
         <div class="meta-h"><span class="fv">YV</span><div><b>yourvenue</b><small>Sponsored</small></div></div>
-        <div class="meta-img"><img src="golf-media/stock/rangeBays-900.webp" alt="" loading="lazy"><div class="ov">Thursday league. <i>All levels welcome.</i></div></div>
+        <div class="meta-img"><img src="golf-media/stock/rangeAction-900.jpg" alt="Golfer mid-swing in a driving range bay" loading="lazy"><div class="ov">Thursday league. <i>All levels welcome.</i></div></div>
         <div class="meta-cta"><div><small style="color:#65676b">yourvenue.com</small><b>Grab a league spot</b></div><span class="bf">Sign up</span></div>
       </div>
     </div>
@@ -1275,8 +1279,8 @@ figure.ly video{width:100%;height:100%;object-fit:cover;display:block}
         <figure class="ly l-life" data-s="1"><img src="golf-media/stock/lowSun-700.webp" alt="Golfer at sunset" loading="lazy" decoding="async"><figcaption>Lifestyle<b>Golf, after work</b></figcaption></figure>
         <div class="ly l-reel" data-s="2"><div class="reel"><div class="ph"><video class="lyv" muted loop playsinline preload="none" poster="golf-media/reel-poster.jpg" aria-label="Vertical golf reel"><source src="golf-media/reel.mp4" type="video/mp4"></video><span>League night, in 20 seconds.</span></div></div></div>
         <figure class="ly l-photo" data-s="3"><img src="golf-media/stock/putter-600.webp" alt="Putter and ball on the green" loading="lazy" decoding="async"><figcaption>Photography<b>Details for Google</b></figcaption></figure>
-        <div class="ly l-gbp" data-s="3"><div class="gbp-h"><span class="fv">YV</span><div><b>Your Venue · Indoor Golf &amp; Lounge</b><small>4.9 ★★★★★ (example) · Indoor golf · Open until 11 PM</small></div></div><div class="gbp-ph"><img src="golf-media/stock/rangeBays-300.webp" alt=""><img src="golf-media/stock/putter-300.webp" alt=""><img src="golf-media/stock/friendsDrinks-300.webp" alt=""></div><div class="gbp-a"><span>Book online</span><span>Directions</span><span>Call</span></div></div>
-        <div class="ly l-page" data-s="4"><div class="pg-nav"><span class="vlogo"><b>YOUR VENUE</b><small>Indoor golf &amp; lounge</small></span><span class="pg-b">Plan a night</span></div><div class="pg-hero"><img src="golf-media/stock/friendsDrinks-700.webp" alt="" loading="lazy" decoding="async"><div><small>Indoor golf · Full bar · Open late</small><b>Bays, drinks and <i>room for your crew.</i></b><span class="pg-b">Plan a group night</span></div></div></div>
+        <div class="ly l-gbp" data-s="3"><div class="gbp-h"><span class="fv">YV</span><div><b>Your Venue · Indoor Golf &amp; Lounge</b><small>4.9 ★★★★★ (example) · Indoor golf · Open until 11 PM</small></div></div><div class="gbp-ph"><img src="golf-media/stock/rangeAction-300.jpg" alt=""><img src="golf-media/stock/putter-300.webp" alt=""><img src="golf-media/stock/friendsDrinks-300.webp" alt=""></div><div class="gbp-a"><span>Book online</span><span>Directions</span><span>Call</span></div></div>
+        <div class="ly l-page" data-s="4"><div class="pg-nav"><span class="vlogo"><b>YOUR VENUE</b><small>Indoor golf &amp; lounge</small></span><span class="pg-b">Plan a night</span></div><div class="pg-hero"><img src="golf-media/stock/golfBar-900.webp" alt="" loading="lazy" decoding="async"><div><small>Indoor golf · Full bar · Open late</small><b>Bays, drinks and <i>room for your crew.</i></b><span class="pg-b">Plan a group night</span></div></div></div>
         <span class="cs-tag">Concept · sample venue</span>
       </div>
     </div>
@@ -1347,8 +1351,8 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.query
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('show'),2800)}
-const U=(k,w)=>`golf-media/stock/${k}-${w}.webp`;
-const IMG={"heroSil": "heroSil", "floodA": "floodA", "floodB": "floodB", "ball2": "ball2", "driverSun": "driverSun", "coupleDusk": "coupleDusk", "golfBar": "golfBar", "bar": "bar", "friendsDrinks": "friendsDrinks", "friends3": "friends3", "rangeBays": "rangeBays", "simRoom": "simRoom", "sunCourse": "sunCourse", "sunCourse2": "sunCourse2", "lowSun": "lowSun", "aerial1": "aerial1", "aerial2": "aerial2", "aerial3": "aerial3", "ballTee": "ballTee", "ballDriver": "ballDriver", "macro": "macro", "toast": "toast", "tent": "tent", "cup": "cup", "putter": "putter", "swingSun": "swingSun", "swing8": "swing8", "rangeTier": "rangeTier", "bayIndoor": "bayIndoor", "bayNet": "bayNet", "bayNight": "bayNight"};
+const U=(k,w)=>`golf-media/stock/${k}-${w}.${k==='rangeAction'?'jpg':'webp'}`;
+const IMG={"heroSil": "heroSil", "floodA": "floodA", "floodB": "floodB", "ball2": "ball2", "driverSun": "driverSun", "coupleDusk": "coupleDusk", "golfBar": "golfBar", "bar": "bar", "friendsDrinks": "friendsDrinks", "friends3": "friends3", "rangeBays": "rangeBays", "simRoom": "simRoom", "sunCourse": "sunCourse", "sunCourse2": "sunCourse2", "lowSun": "lowSun", "aerial1": "aerial1", "aerial2": "aerial2", "aerial3": "aerial3", "ballTee": "ballTee", "ballDriver": "ballDriver", "macro": "macro", "toast": "toast", "tent": "tent", "cup": "cup", "putter": "putter", "swingSun": "swingSun", "swing8": "swing8", "rangeTier": "rangeTier", "bayIndoor": "bayIndoor", "bayNet": "bayNet", "bayNight": "bayNight", "rangeAction": "rangeAction"};
 
 /* =====================================================================
    OFFER — edit tiers, add-ons, terms and contact here.
@@ -1535,7 +1539,7 @@ function viewDiscover(){
   <div class="org"><b style="font-size:15px">Your Venue · Indoor Golf &amp; Lounge</b><div class="d">4.9 ★★★★★ (example) · Golf · Open until 11 PM</div><div class="d">Leagues · Lessons · Private events</div><div style="display:flex;gap:6px;margin-top:10px"><button class="lpb sm" data-open-lp>Website</button><span class="lpb sm ghost" style="color:#1a73e8">Call</span><span class="lpb sm ghost" style="color:#1a73e8">Directions</span></div></div>
   <span class="tap">↑ Tap Website · concept listing</span></div>`;
  if(s==='instagram')return`<div class="pv igp"><div style="display:flex;justify-content:space-between;padding:6px 14px 10px;font:700 20px/1 -apple-system,Arial,sans-serif">Instagram<span style="font-size:15px">♡ ✉</span></div><div class="ph"><span class="a">YV</span><div><b>yourvenue</b><small>Sponsored</small></div></div>
-  <button class="im" data-open-lp aria-label="Open the ad"><img src="${U(IMG.rangeBays,700)}" alt=""><span class="ov">Thursday league. <i>All levels welcome.</i></span></button><button class="lk" data-open-lp><span>Plan a group night</span><span>›</span></button><div class="cap"><b>yourvenue</b> Bays, drinks and a coach for first-timers. Bring the team, or grab a league spot.</div><span class="tap">↑ Tap the ad · concept</span></div>`;
+  <button class="im" data-open-lp aria-label="Open the ad"><img src="${U(IMG.rangeAction,700)}" alt=""><span class="ov">Thursday league. <i>All levels welcome.</i></span></button><button class="lk" data-open-lp><span>Plan a group night</span><span>›</span></button><div class="cap"><b>yourvenue</b> Bays, drinks and a coach for first-timers. Bring the team, or grab a league spot.</div><span class="tap">↑ Tap the ad · concept</span></div>`;
  return`<div class="msgs"><div class="who"><i>SK</i><b>Sam K.</b><small>iMessage</small></div><div class="bub in">We did our team night here, so fun. Even the people who'd never swung a club.<button class="lnk" data-open-lp style="border:0;width:100%;text-align:left;font:inherit"><b>Group Nights &amp; Team Outings · Your Venue</b><small>yourvenue.com/groups</small></button></div><span class="bmeta">Sample referral</span><span class="tap">↑ Tap the link</span></div>`;
 }
 function viewLanding(){return`<div class="lp" data-view="lp"><div class="lp-nav">${LOGO}<button class="lpb sm" data-lp-form>Plan a night</button></div>
@@ -1543,7 +1547,7 @@ function viewLanding(){return`<div class="lp" data-view="lp"><div class="lp-nav"
  <div class="lp-trust"><div><b>[#] bays</b>TrackMan simulators</div><div><b>Full bar</b>Food &amp; drink packages</div><div><b>Leagues</b>Every week, all levels</div><div><b>Coaches</b>Lessons &amp; fitting</div></div>
  <div class="lp-sec" id="lp-nights"><div class="lp-ey">Pick your night</div><h2>What are you <i>planning?</i></h2><div class="nights2">
   <button data-pick="Team outing"><img src="${U(IMG.toast,400)}" alt=""><span>Team outings<small>All bays · packages</small></span></button>
-  <button data-pick="League sign-up"><img src="${U(IMG.rangeBays,400)}" alt=""><span>Leagues<small>Thursdays · all levels</small></span></button>
+  <button data-pick="League sign-up"><img src="${U(IMG.rangeAction,400)}" alt=""><span>Leagues<small>Thursdays · all levels</small></span></button>
   <button data-pick="Birthday or celebration"><img src="${U(IMG.friendsDrinks,400)}" alt=""><span>Celebrations<small>Birthdays · parties</small></span></button>
   <button data-pick="Lessons or fitting"><img src="${U(IMG.bayNet,400)}" alt=""><span>Lessons<small>Coaches · fitting</small></span></button></div></div>
  <div class="lp-sec"><div class="lp-ey">How group nights work</div><div class="lp-opts"><div><span>01</span><div><b>Tell us the date</b>And roughly how many are coming.</div></div><div><span>02</span><div><b>Get your packages</b>Bays, food and drinks, by text.</div></div><div><span>03</span><div><b>Lock it in</b>A deposit holds your bays.</div></div><div><span>04</span><div><b>Play</b>A coach gets first-timers swinging.</div></div></div></div>

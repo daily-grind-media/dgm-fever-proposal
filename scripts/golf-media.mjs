@@ -14,7 +14,7 @@ const failed = [];
 await Promise.all(man.map(async (m) => {
   for (let i = 0; i < 3; i++) {
     try {
-      const r = await fetch(m.url, { signal: AbortSignal.timeout(20000) });
+      const r = await fetch(m.url, { signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'Mozilla/5.0 (build; dgm-proposals)' } });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       await fs.writeFile(path.join(dir, m.file), Buffer.from(await r.arrayBuffer()));
       ok++;
