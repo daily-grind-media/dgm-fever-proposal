@@ -1248,7 +1248,7 @@ body.pres #s-part2{min-height:0;position:fixed;overflow-y:auto}
 .st-comp .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(28,26,26,.55),transparent 38%);pointer-events:none}
 .st-foot{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) minmax(0,1.05fr);gap:clamp(16px,2.4vw,40px);align-items:start;margin-top:clamp(28px,3.4vw,48px);padding-top:24px;border-top:1px solid var(--hair-n)}
 .st-foot .pair{display:grid;gap:8px;min-width:0}
-.st-foot .pair b{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.3vw,38px);line-height:.88;letter-spacing:-.005em}
+.st-foot .pair b{font-family:var(--f-s);font-weight:400;font-size:clamp(24px,2.1vw,34px);line-height:1.05;letter-spacing:-.005em}
 .st-foot .pair p{font-size:14.5px;line-height:1.5;color:var(--on-night-soft)}
 .st-foot .plus{font-stretch:62%;font-weight:300;font-size:clamp(34px,3vw,52px);line-height:.8;color:var(--brass)}
 .st-foot .loc{font-size:14.5px;line-height:1.55;color:var(--on-night-soft);border-left:1px solid var(--brass);padding-left:16px}
@@ -1276,7 +1276,7 @@ body.pres #s-part2{min-height:0;position:fixed;overflow-y:auto}
 @keyframes ajIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .aj-p .t{display:grid;gap:14px;align-content:start;min-width:0}
 .aj-p .t .lab{color:var(--brass)}
-.aj-p h3{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(38px,3.6vw,62px);line-height:.84;letter-spacing:-.005em}
+.aj-p h3{font-family:var(--f-s);font-weight:400;text-transform:none;font-size:clamp(34px,3.2vw,54px);line-height:1;letter-spacing:-.01em}
 .aj-p .t p{font-size:15.5px;line-height:1.6;color:var(--on-night-soft);max-width:46ch}
 .aj-p .t p b{color:var(--on-night);font-weight:500}
 .aj-next{justify-self:start;margin-top:6px;background:none;border:0;border-bottom:1px solid var(--brass);padding:4px 0;font:600 10px/1 var(--f);letter-spacing:.22em;text-transform:uppercase;color:var(--brass-lt)}
@@ -1305,11 +1305,11 @@ body.pres #s-part2{min-height:0;position:fixed;overflow-y:auto}
 .facts3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .facts3 div{padding:14px 16px;display:grid;gap:6px}
 .facts3 div+div{border-left:1px solid var(--hair-n)}
-.facts3 b{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(22px,1.9vw,30px);line-height:.9}
+.facts3 b{font-family:var(--f-s);font-weight:400;font-size:clamp(20px,1.7vw,26px);line-height:1.05}
 .facts3 span{font-size:11.5px;color:var(--on-night-soft);line-height:1.35}
 .tree{display:grid;gap:10px}
 .tree .src{display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--night);border:1px solid var(--brass)}
-.tree .src b{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:26px;line-height:.9}
+.tree .src b{font-family:var(--f-s);font-weight:400;font-size:26px;line-height:1}
 .tree .src span{font-size:12.5px;color:var(--on-night-soft)}
 .tree .kids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;position:relative;padding-top:14px}
 .tree .kids::before{content:"";position:absolute;left:24px;right:24px;top:0;height:14px;border:1px solid var(--hair-n);border-bottom:0}
@@ -1319,7 +1319,7 @@ body.pres #s-part2{min-height:0;position:fixed;overflow-y:auto}
 .layers{display:grid;gap:8px}
 .layers div{display:grid;grid-template-columns:minmax(0,.36fr) minmax(0,1fr);gap:14px;align-items:baseline;padding:12px 14px;border:1px solid var(--hair-n);background:linear-gradient(90deg,rgba(194,163,158,.12),transparent 60%)}
 .layers div:nth-child(2){margin-left:4%}.layers div:nth-child(3){margin-left:8%}.layers div:nth-child(4){margin-left:12%}
-.layers b{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:22px;line-height:.92;color:var(--brass-lt)}
+.layers b{font-family:var(--f-s);font-weight:400;font-size:22px;line-height:1.05;color:var(--brass-lt)}
 .layers span{font-size:13.5px;line-height:1.45;color:var(--on-night)}
 .dist{display:grid}
 .dist .hub{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px 14px;background:var(--night);border:1px solid var(--brass);margin-bottom:8px}
@@ -1670,6 +1670,109 @@ body.pres #s-part2{min-height:0;position:fixed;overflow-y:auto}
 </section>
 
 <!-- ======================= CH3 · FLAGSHIP ======================= -->
+<section class="sec" id="s-podcast" data-ch="2" data-title="The DGM Podcast + Authority System">
+  <div class="wrap">
+    <div class="st-head"><div><span class="ey"><span>02</span><i>The DGM Podcast + Authority System</i></span><h2 class="h2" style="margin-top:20px">The studio gives Bottger a voice. <b>The Authority System puts it everywhere clients look.</b></h2></div><p class="body">Lauren, Faith and Claire answer the same coverage questions every week, and almost none of those answers are published. DGM records them as conversations in our podcast studio, often with the realtors, estate attorneys and CPAs who already refer clients, then turns each one into content for every channel where Bottger’s clients spend time.</p></div>
+    <div class="st-comp">
+      <figure class="frame rv mask" style="margin:0"><img src="bottger-assets/studio-wide.jpg" alt="DGM podcast studio: two leather chairs, a walnut table and two Shure microphones against a lit slatted wall" loading="lazy"><span class="credit">DGM podcast studio</span></figure>
+      <figure class="frame rv mask" style="margin:0"><img src="bottger-assets/studio-mics.jpg" alt="Two Shure broadcast microphones facing each other across the studio table" loading="lazy" style="object-position:50% 45%"></figure>
+      <figure class="frame rv mask" style="margin:0"><img src="bottger-assets/studio-mirror.jpg" alt="Behind the scenes in the DGM studio: the interview set, lighting and production gear reflected in a mirror wall" loading="lazy" style="object-position:45% 55%"></figure>
+    </div>
+    <div class="st-foot">
+      <div class="pair"><span class="lab">Podcast studio · establishes the voice</span><b>Conversations with people clients already trust</b><p>Bottger’s producers, recorded alongside referral partners in a broadcast-quality studio. Expertise people can hear and see, not just read about.</p></div>
+      <span class="plus" aria-hidden="true">+</span>
+      <div class="pair"><span class="lab" style="color:var(--brass)">Authority System · multiplies the reach</span><b>One conversation, multiplied</b><p>Strategy, production, repurposing, publishing and optimization, fully managed by DGM and built from knowledge the team already has.</p></div>
+      <p class="loc"><b>Recorded in the DGM studio.</b>Sessions are planned around the agency’s calendar, so the team only needs to show up and talk. Partner guests leave with a professional episode to share with their own clients, which puts Bottger in front of two audiences at once.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec dk2" id="s-journey" data-ch="2" data-title="How the Authority System works">
+  <div class="wrap">
+    <div class="aj-head"><div><span class="ey"><span>02</span><i>How the Authority System works</i></span><h2 class="h2" style="margin-top:20px">A fully managed system, <b>not a folder of video files.</b></h2></div><p class="body">DGM builds the strategy, produces the episodes, multiplies them across channels, publishes them and keeps improving the plan. Six stages, on a steady rhythm. Select a stage.</p></div>
+    <div class="aj" id="aj">
+      <div class="aj-steps" role="tablist" aria-label="Authority System stages">
+        <button role="tab" id="aj-t1" aria-controls="aj-p1" aria-selected="true" data-aj="1"><i>01</i><span><b>Research &amp; strategy</b><small>Questions, intent, the Authority Blueprint</small></span></button>
+        <button role="tab" id="aj-t2" aria-controls="aj-p2" aria-selected="false" data-aj="2"><i>02</i><span><b>Studio production</b><small>Producers and partner guests</small></span></button>
+        <button role="tab" id="aj-t3" aria-controls="aj-p3" aria-selected="false" data-aj="3"><i>03</i><span><b>Post-production</b><small>Edit, audio, reels, captions</small></span></button>
+        <button role="tab" id="aj-t4" aria-controls="aj-p4" aria-selected="false" data-aj="4"><i>04</i><span><b>Content multiplication</b><small>One episode, many formats</small></span></button>
+        <button role="tab" id="aj-t5" aria-controls="aj-p5" aria-selected="false" data-aj="5"><i>05</i><span><b>Publishing &amp; distribution</b><small>Managed by DGM</small></span></button>
+        <button role="tab" id="aj-t6" aria-controls="aj-p6" aria-selected="false" data-aj="6"><i>06</i><span><b>Measurement &amp; optimization</b><small>Learn, refine, connect</small></span></button>
+      </div>
+      <div class="aj-panel">
+        <div class="aj-p on" role="tabpanel" id="aj-p1" aria-labelledby="aj-t1">
+          <div class="t"><span class="lab">Stage 01</span><h3>Research &amp; strategy</h3><p>We research Bottger’s communities, ideal clients and <b>the coverage questions people actually search for,</b> and find the moments when a realtor, attorney or CPA would naturally send someone to an agent.</p><p>That becomes the <b>Authority Blueprint</b>: content pillars, episode topics, partner guests, hooks and calls to action, coordinated across the right channels.</p><button class="aj-next" data-aj-next>Next stage →</button></div>
+          <div class="aj-v"><div class="vh"><span class="lab">Question bank · illustrative</span><span class="lab">Intent</span></div>
+            <div class="qb">
+              <div><span>Does my homeowners policy cover the horses and the barn?</span><em class="hi">Equine · high</em></div>
+              <div><span>My home insurance was non-renewed. What now?</span><em class="hi">Urgent · high</em></div>
+              <div><span>What should I review before closing on a home in the Ranch?</span><em>Realtor</em></div>
+              <div><span>Where does life insurance fit in an estate plan?</span><em>Attorney</em></div>
+              <div><span>What coverage should a new business set up first?</span><em>CPA</em></div>
+              <div><span>Independent agency or captive agent: what’s the difference?</span><em class="hi">Comparison · high</em></div>
+            </div>
+            <div class="chips"><span>Authority Blueprint</span><span>Content pillars</span><span>Episode topics</span><span>Partner guests</span><span>Hooks</span><span>CTAs</span><span>Channel strategy</span></div></div>
+        </div>
+        <div class="aj-p off" role="tabpanel" id="aj-p2" aria-labelledby="aj-t2" aria-hidden="true">
+          <div class="t"><span class="lab">Stage 02</span><h3>Studio production</h3><p>We plan each episode, help the team invite partner guests, and record in the DGM studio with <b>broadcast audio and multi-camera video.</b></p><p>Each conversation pairs a Bottger producer with a professional their clients already trust, so the expertise lands with credibility on both sides of the table.</p><button class="aj-next" data-aj-next>Next stage →</button></div>
+          <div class="aj-v"><div class="vh"><span class="lab">Season outline · concept</span><span class="lab" style="color:var(--brass)">It Doesn’t Have to Be Complicated</span></div>
+            <div class="ol">
+              <div><i>00</i><span>Cold open<q>The worst time to read your policy is the day after something happens.</q></span><em>Hook</em></div>
+              <div><i>01</i><span>With a realtor: what buyers miss before closing</span><em>Partner</em></div>
+              <div><i>02</i><span>With an estate attorney: where coverage fits the plan</span><em>Partner</em></div>
+              <div><i>03</i><span>With a CPA: protecting a business as it grows</span><em>Partner</em></div>
+              <div><i>04</i><span>Faith on farm, ranch and equine coverage</span><em>Producer</em></div>
+              <div class="cta"><i>CTA</i><span>Book a coverage review</span><em>CTA</em></div>
+            </div></div>
+        </div>
+        <div class="aj-p off" role="tabpanel" id="aj-p3" aria-labelledby="aj-t3" aria-hidden="true">
+          <div class="t"><span class="lab">Stage 03</span><h3>Post-production</h3><p>Our editors cut the <b>full-length episodes</b>, produce audio versions for podcast platforms, and pull the strongest moments as <b>short-form reels and clips.</b></p><p>Every piece gets professional editing, captions and platform formatting, and insurance content is checked for accuracy and compliance before anything is published.</p><button class="aj-next" data-aj-next>Next stage →</button></div>
+          <div class="aj-v aj-ph"><div class="frame"><img src="bottger-assets/studio-chair.jpg" alt="The guest chair in the DGM studio, beside lit shelving" loading="lazy" style="object-position:50% 58%"></div>
+            <div class="facts3"><div><b>Full episodes</b><span>Video and audio</span></div><div><b>Reels &amp; clips</b><span>Pulled from each episode</span></div><div><b>Captions</b><span>Formatted for each platform</span></div></div></div>
+        </div>
+        <div class="aj-p off" role="tabpanel" id="aj-p4" aria-labelledby="aj-t4" aria-hidden="true">
+          <div class="t"><span class="lab">Stage 04</span><h3>Content multiplication</h3><p>Each episode and the Authority Blueprint together generate a <b>connected set of content,</b> from full episodes to articles, email and partner-ready clips.</p><p>These are the system’s capabilities and possible outputs. The actual mix is shaped after discovery.</p><button class="aj-next" data-aj-next>Next stage →</button></div>
+          <div class="aj-v"><div class="tree">
+            <div class="src"><b>Partner episode</b><span>+ the Authority Blueprint</span></div>
+            <div class="kids nocount">
+              <div><span>Full-length video and audio episodes</span></div>
+              <div><span>Short-form reels and clips</span></div>
+              <div><span>Clips partners share with their clients</span></div>
+              <div><span>LinkedIn thought leadership</span></div>
+              <div><span>Facebook and Instagram content</span></div>
+              <div><span>YouTube content</span></div>
+              <div><span>SEO-informed articles and FAQ pages</span></div>
+              <div><span>Client email newsletter</span></div>
+              <div><span>Google Business Profile posts</span></div>
+              <div><span>Quote graphics</span></div>
+            </div></div></div>
+        </div>
+        <div class="aj-p off" role="tabpanel" id="aj-p5" aria-labelledby="aj-t5" aria-hidden="true">
+          <div class="t"><span class="lab">Stage 05 · managed</span><h3>Publishing &amp; distribution</h3><p>DGM doesn’t hand over files. <b>We manage the workflow from recording through publishing.</b></p><p>Approved content goes out across Instagram, Facebook, LinkedIn, YouTube, podcast platforms and Google Business Profile <b>where it fits each channel,</b> on a consistent calendar. Partners get their clips to share, so every episode reaches their audience too.</p><button class="aj-next" data-aj-next>Next stage →</button></div>
+          <div class="aj-v"><div class="vh"><span class="lab">Managed by DGM</span><span class="lab" style="color:var(--brass)">End to end</span></div>
+            <div class="ol">
+              <div><i>01</i><span>Content planning and scheduling</span><em>Calendar</em></div>
+              <div><i>02</i><span>Platform-specific formatting</span><em>Format</em></div>
+              <div><i>03</i><span>Copywriting and captions</span><em>Copy</em></div>
+              <div><i>04</i><span>Publishing approved content across agreed channels</span><em>Publish</em></div>
+              <div><i>05</i><span>Partner share kits for every episode</span><em>Partners</em></div>
+              <div><i>06</i><span>Quality control and compliance review</span><em>QC</em></div>
+            </div></div>
+        </div>
+        <div class="aj-p off" role="tabpanel" id="aj-p6" aria-labelledby="aj-t6" aria-hidden="true">
+          <div class="t"><span class="lab">Stage 06</span><h3>Measurement &amp; optimization</h3><p>We track how content performs, which topics bring people to the site, and which episodes lead to coverage reviews or partner referrals.</p><p>Those findings refine the Authority Blueprint and the next round of episodes, and <b>connect content to the same CRM that tracks every inquiry.</b></p><button class="aj-next" data-aj-next>Back to stage 01 ↺</button></div>
+          <div class="aj-v"><div class="layers">
+            <div><b>Monitor</b><span>Content performance and engagement</span></div>
+            <div><b>Evaluate</b><span>Traffic, audience response and coverage reviews booked</span></div>
+            <div><b>Identify</b><span>The topics, partners and formats that work</span></div>
+            <div><b>Refine &amp; connect</b><span>The Authority Blueprint, future episodes and the lead-generation plan</span></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sec lt" id="s-flagship" data-ch="3" data-title="The Website">
   <div class="wrap">
     <div class="flag-head"><div><span class="ey"><span>03</span><i>The Website &amp; Search</i></span><h2 class="h2" style="margin-top:20px">A website that explains the coverage <b>before the first call.</b></h2><p class="body">A concept for the Bottger website DGM would design and build: a page for every line, proof up front, one clear next step, and a search structure built in from the start. <span class="concept">Concept</span></p></div>
@@ -2416,6 +2519,14 @@ setCh(chFromScroll());
 setStep('ad');renderAll(false);updateChrome();cur=currentFromScroll();navSolid();parallax();
 })();
 
+</script>
+<script>
+(function(){const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const aj=$('#aj');if(!aj)return;const tabs=$$('[data-aj]',aj),panels=$$('.aj-p',aj);
+const show=n=>{tabs.forEach(t=>{const on=t.dataset.aj===String(n);t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});panels.forEach((p,i)=>{const on=i+1===n;p.classList.toggle('on',on);p.classList.toggle('off',!on);p.setAttribute('aria-hidden',!on)})};
+let cur=1;tabs.forEach(t=>t.addEventListener('click',()=>{cur=+t.dataset.aj;show(cur)}));
+$$('[data-aj-next]',aj).forEach(b=>b.addEventListener('click',()=>{cur=cur%6+1;show(cur);tabs[cur-1].focus({preventScroll:true})}));
+aj.addEventListener('keydown',e=>{if(!e.target.matches('[data-aj]'))return;if(e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;e.preventDefault();e.stopPropagation();cur=e.key==='ArrowDown'?cur%6+1:(cur+4)%6+1;show(cur);tabs[cur-1].focus()});show(1)})();
 </script>
 </body>
 </html>
