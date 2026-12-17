@@ -1472,6 +1472,7 @@ body.pres #s-part2{min-height:0;position:fixed;overflow-y:auto}
       <a href="#s-ads" data-ch="4" data-goto="s-ads"><i>04</i>Acquisition</a>
       <a href="#s-crm" data-ch="5" data-goto="s-crm"><i>05</i>Infrastructure</a>
       <a href="#s-method" data-ch="6" data-goto="s-method"><i>06</i>How we work</a>
+      <a href="#partii" data-p2 class="p2"><i>II</i>The plan</a>
     </nav>
     <span class="nav-now" id="nav-now"></span>
     <div class="nav-r">
@@ -1488,6 +1489,7 @@ body.pres #s-part2{min-height:0;position:fixed;overflow-y:auto}
   <a href="#s-ads" data-ch="4" data-goto="s-ads"><span>04 Acquisition</span><i></i></a>
   <a href="#s-crm" data-ch="5" data-goto="s-crm"><span>05 Infrastructure</span><i></i></a>
   <a href="#s-method" data-ch="6" data-goto="s-method"><span>06 How we work</span><i></i></a>
+  <a href="#partii" data-p2><span>II The plan</span><i></i></a>
 </nav>
 
 <div class="index" id="index" role="dialog" aria-label="Chapter index">
@@ -1499,7 +1501,7 @@ body.pres #s-part2{min-height:0;position:fixed;overflow-y:auto}
     <a href="#s-flagship" data-goto="s-flagship" data-img="2"><i>03</i><b>The Website &amp; Search</b></a>
     <a href="#s-ads" data-goto="s-ads" data-img="3"><i>04</i><b>The Acquisition Experience</b></a>
     <a href="#s-crm" data-goto="s-crm" data-img="4"><i>05</i><b>The Growth Infrastructure</b></a>
-    <a href="#s-method" data-goto="s-method" data-img="5"><i>06</i><b>How We Work</b></a>
+    <a href="#s-method" data-goto="s-method" data-img="5"><i>06</i><b>How We Work</b></a> <span class="index-part">After our conversation</span> <a href="#p2-hero" data-p2><i>07</i><b>What We Heard</b></a> <a href="#hub" data-p2><i>08</i><b>One Hub &amp; How Content Is Made</b></a> <a href="#levels" data-p2><i>09</i><b>The Build &amp; Monthly Levels</b></a> <a href="#next" data-p2><i>10</i><b>Investment &amp; Next Steps</b></a>
     <div class="index-tools"><span class="lab">Presenter tools</span><button class="ibtn" id="btn-reset-top">Reset demo</button></div>
   </div>
   <div class="index-r" id="index-r">
@@ -2078,13 +2080,545 @@ body.pres #s-part2{min-height:0;position:fixed;overflow-y:auto}
     <h2 class="close-wm" style="margin-top:18px">Let’s keep it <em>simple.</em></h2>
     <div class="close-grid">
       <div class="a"><span class="lab ws-lab" style="color:var(--brass-lt)">Next steps</span><div class="agenda"><div><span>01</span>Our conversation: the lines you want to grow, your ideal clients and what’s in place today</div><div><span>02</span>We refine this strategy around what we learn</div><div><span>03</span>A tailored proposal with scope, timeline and investment</div><div><span>04</span>Approve the plan, then schedule the first production day</div></div></div>
-      <div class="b" style="display:grid;gap:8px;align-content:start"><span class="lab" style="color:var(--brass-lt)">Daily Grind Media</span><b class="close-name">Lo Anderson</b><span style="color:rgba(247,245,240,.75)">Account Strategy &amp; Growth</span><span class="sel">lo@dailygrindmediapro.com</span><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px"><button class="btn br" data-goto="s-hero">Back to the beginning</button><button class="btn" data-goto="s-demo">Replay the demo</button></div></div>
+      <div class="b" style="display:grid;gap:8px;align-content:start"><span class="lab" style="color:var(--brass-lt)">Daily Grind Media</span><b class="close-name">Lo Anderson</b><span style="color:rgba(247,245,240,.75)">Account Strategy &amp; Growth</span><span class="sel">lo@dailygrindmediapro.com</span><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px"><button class="btn br" data-goto="s-hero">Back to the beginning</button><button class="btn" data-goto="s-demo">Replay the demo</button><a class="btn br" href="#partii" data-p2>Part II: The plan</a></div></div>
     </div>
     <p class="srcs-note">Imagery is Bottger’s own, from bottgerplanning.com, used to present concepts back to Bottger. The social profile, video animatic, website, search results, ads, landing page and CRM are concepts. Pipeline and report figures are modeled sample data. Findings reflect public information reviewed in December 2026; search results vary by location and change daily. Testimonial quoted from bottgerplanning.com.</p>
   </div>
 </section>
 
 </main>
+<!-- ======================= PART II · THE PLAN (added Dec 2026) ======================= -->
+<style>
+#partii{
+  --night:#1C1A1A;--night-2:#242121;--night-3:#2E2A2A;
+  --bone:#EEE7E1;--bone-2:#E6DDD6;--paper:#F8F4EF;
+  --ink:#121212;--ink-soft:#6B6461;--on-night:#F1EBE6;--on-night-soft:#A39A96;
+  --brass:#C2A39E;--brass-lt:#DCC3BE;--bronze:#8C6B66;
+  --hair:rgba(18,18,18,.14);--hair-n:rgba(236,233,226,.14);
+  --f:"Archivo","Helvetica Neue",Arial,sans-serif;--s:"Inria Serif",Georgia,serif;--a:"Aboreto","Archivo",sans-serif;
+  --gl:max(32px,env(safe-area-inset-left,0px));--gr:max(32px,env(safe-area-inset-right,0px));
+}
+@media (max-width:640px){#partii{--gl:max(18px,env(safe-area-inset-left,0px));--gr:max(18px,env(safe-area-inset-right,0px))}}
+#partii *{box-sizing:border-box}
+#partii{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--f);-webkit-font-smoothing:antialiased}
+#partii .wrap{max-width:1240px;margin:0 auto;padding:0 var(--gr) 0 var(--gl)}
+#partii section{padding:clamp(72px,9vw,140px) 0;position:relative}
+#partii .dk{background:var(--night);color:var(--on-night)}
+#partii .dk2{background:var(--night-2);color:var(--on-night)}
+#partii .bone{background:var(--bone)}
+#partii .ey{display:flex;align-items:center;gap:14px;font:600 10.5px/1 var(--f);letter-spacing:.24em;text-transform:uppercase;color:var(--bronze)}
+#partii .ey span{font-stretch:62%;font-weight:800;font-size:22px;letter-spacing:0;color:var(--bronze)}
+#partii .dk .ey,#partii .dk2 .ey,#partii .dk .ey span,#partii .dk2 .ey span{color:var(--brass-lt)}
+#partii .lab{font:600 10.5px/1.4 var(--f);letter-spacing:.22em;text-transform:uppercase;color:var(--bronze)}
+#partii .dk .lab,#partii .dk2 .lab{color:var(--brass-lt)}
+#partii h1,#partii h2,#partii h3{margin:0;font-family:var(--f)}
+#partii .h2{font-stretch:115%;font-weight:200;font-size:clamp(36px,4.6vw,72px);line-height:1.02;letter-spacing:-.035em;margin-top:20px;max-width:18ch}
+#partii .h2 em{font-family:var(--s);font-style:italic;font-weight:300;letter-spacing:-.01em;font-stretch:100%}
+#partii .lede{font-size:clamp(17px,1.5vw,20px);line-height:1.6;max-width:62ch;color:var(--ink-soft);margin:22px 0 0}
+#partii .dk .lede,#partii .dk2 .lede{color:var(--on-night-soft)}
+#partii .head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(36px,4vw,60px)}
+@media (max-width:900px){#partii .head{grid-template-columns:1fr}}
+#partii .src{font-size:12px;color:var(--ink-soft)}
+#partii .dk .src,#partii .dk2 .src{color:var(--on-night-soft)}
+#partii .src a{color:inherit}
+#partii #p2-hero{min-height:min(92svh,940px);display:flex;align-items:center;background:radial-gradient(90% 70% at 85% 30%,rgba(194,163,158,.14),transparent 60%),var(--night);color:var(--on-night)}
+#partii .brand{font:600 11px/1 var(--f);letter-spacing:.26em;text-transform:uppercase;color:var(--on-night-soft)}
+#partii .brand b{color:var(--on-night);font-weight:700}
+#partii .track{display:flex;align-items:center;gap:16px;max-width:760px;margin-top:48px;font:600 10px/1 var(--f);letter-spacing:.24em;text-transform:uppercase}
+#partii .track span{display:flex;align-items:center;gap:10px;white-space:nowrap}
+#partii .track i{font-style:normal;font-stretch:62%;font-weight:800;font-size:22px;letter-spacing:0}
+#partii .track .was{color:var(--on-night-soft);opacity:.75}
+#partii .track .now i{color:var(--brass-lt)}
+#partii .track .rule{flex:1;min-width:40px;height:1px;background:linear-gradient(90deg,var(--hair-n),var(--brass))}
+#partii .p2-h{font-stretch:115%;font-weight:200;font-size:clamp(54px,8.4vw,150px);line-height:.92;letter-spacing:-.05em;margin-top:28px}
+#partii .p2-h em{font-family:var(--s);font-style:italic;font-weight:300;letter-spacing:-.02em;font-stretch:100%;color:var(--brass-lt)}
+#partii .toc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--hair-n);margin-top:56px}
+#partii .toc a{color:var(--on-night);text-decoration:none;padding:18px 18px 4px 0;display:grid;gap:8px;font-size:14px;line-height:1.4}
+#partii .toc a + a{padding-left:18px;border-left:1px solid var(--hair-n)}
+#partii .toc a b{font-stretch:62%;font-weight:800;font-size:26px;line-height:1;color:var(--brass)}
+@media (max-width:760px){#partii .toc{grid-template-columns:repeat(2,minmax(0,1fr))}
+#partii .toc a:nth-child(3){padding-left:0;border-left:0}}
+#partii .heard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+#partii .heard div{padding:24px 24px 26px 0;border-bottom:1px solid var(--hair)}
+#partii .heard div:not(:nth-child(3n+1)){padding-left:24px;border-left:1px solid var(--hair)}
+#partii .heard b{display:block;font-family:var(--s);font-weight:400;font-size:21px;line-height:1.3;margin-bottom:8px}
+#partii .heard p{margin:0;color:var(--ink-soft);font-size:15px}
+@media (max-width:900px){#partii .heard{grid-template-columns:1fr}
+#partii .heard div:not(:nth-child(3n+1)){padding-left:0;border-left:0}}
+#partii .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--hair-n)}
+#partii .stat{padding:28px 28px 8px 0;display:grid;gap:12px;align-content:start}
+#partii .stat + .stat{padding-left:28px;border-left:1px solid var(--hair-n)}
+#partii .stat .n{font-stretch:62%;font-weight:800;font-size:clamp(64px,7vw,112px);line-height:.8;color:var(--brass-lt);letter-spacing:-.01em}
+#partii .stat p{margin:0;font-size:15.5px;line-height:1.55}
+#partii .stat .so{font-size:14px;color:var(--on-night-soft);border-left:2px solid var(--brass);padding-left:12px}
+#partii .stats + .stats{border-top:1px solid var(--hair-n);margin-top:28px}
+@media (max-width:900px){#partii .stats{grid-template-columns:1fr}
+#partii .stat + .stat{padding-left:0;border-left:0;border-top:1px solid var(--hair-n)}}
+#partii .hub{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--hair);border:1px solid var(--hair)}
+#partii .hub div{background:var(--paper);padding:26px 22px;display:grid;gap:10px;align-content:start}
+#partii .hub h3{font-stretch:100%;font-weight:600;font-size:17px}
+#partii .hub p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+#partii .callout{margin-top:28px;padding:24px 28px;background:var(--night);color:var(--on-night);display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+#partii .callout b{font-stretch:62%;font-weight:800;font-size:44px;line-height:.9;color:var(--brass-lt)}
+#partii .callout p{margin:0;font-size:16px;line-height:1.55}
+@media (max-width:900px){#partii .hub{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){#partii .hub{grid-template-columns:1fr}
+#partii .callout{grid-template-columns:1fr}}
+#partii .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--hair-n)}
+#partii .steps div{padding:24px 20px 10px 0;display:grid;gap:10px;align-content:start}
+#partii .steps div + div{padding-left:20px;border-left:1px solid var(--hair-n)}
+#partii .steps i{font-style:normal;font-stretch:62%;font-weight:800;font-size:34px;line-height:1;color:var(--brass)}
+#partii .steps h3{font-weight:600;font-size:16px}
+#partii .steps p{margin:0;font-size:14.5px;color:var(--on-night-soft)}
+@media (max-width:1000px){#partii .steps{grid-template-columns:1fr}
+#partii .steps div + div{padding-left:0;border-left:0;border-top:1px solid var(--hair-n)}}
+#partii .formats{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+#partii .formats span{border:1px solid var(--hair-n);padding:10px 14px;font-size:13.5px}
+#partii .formats span b{color:var(--brass-lt);font-weight:600}
+#partii .build{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,64px);align-items:start}
+#partii .list{margin:0;padding:0;border-top:1px solid var(--ink);counter-reset:n}
+#partii .list li{list-style:none;display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--hair);counter-increment:n}
+#partii .list li::before{content:counter(n,decimal-leading-zero);font-stretch:62%;font-weight:800;font-size:24px;line-height:1;color:var(--bronze)}
+#partii .list b{display:block;font-weight:600;font-size:16.5px;margin-bottom:4px}
+#partii .list span{color:var(--ink-soft);font-size:14.5px}
+#partii .price{background:var(--night);color:var(--on-night);padding:clamp(24px,2.6vw,38px);display:grid;gap:16px}
+#partii .price .big{font-stretch:62%;font-weight:800;font-size:clamp(84px,9vw,140px);line-height:.78;letter-spacing:-.02em}
+#partii .price .big small{font-size:.32em;font-weight:600;font-stretch:100%;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-lt);margin-left:10px;vertical-align:top}
+#partii .price p{margin:0;font-size:14.5px;color:var(--on-night-soft)}
+#partii .price .row{border-top:1px solid var(--hair-n);padding-top:14px;display:flex;justify-content:space-between;gap:12px;font-size:14.5px}
+#partii .price .row b{color:var(--brass-lt);font-weight:600}
+@media (max-width:900px){#partii .build{grid-template-columns:1fr}}
+#partii .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--hair);border:1px solid var(--hair);align-items:stretch}
+#partii .tier{background:var(--paper);padding:clamp(22px,2.4vw,34px);display:flex;flex-direction:column;gap:16px;position:relative}
+#partii .tier.rec{background:var(--night);color:var(--on-night)}
+#partii .tier .tag{position:absolute;top:0;right:0;background:var(--brass);color:var(--night);font:700 9.5px/1 var(--f);letter-spacing:.2em;text-transform:uppercase;padding:9px 12px}
+#partii .tier h3{font-family:var(--a);font-weight:400;font-size:28px;letter-spacing:.06em}
+#partii .tier .for{font-family:var(--s);font-style:italic;font-size:17px;line-height:1.4;color:var(--ink-soft)}
+#partii .tier.rec .for{color:var(--on-night-soft)}
+#partii .tier .amt{font-stretch:62%;font-weight:800;font-size:clamp(64px,6vw,92px);line-height:.8;letter-spacing:-.01em}
+#partii .tier .amt small{font-size:.24em;font-weight:600;font-stretch:100%;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);margin-left:6px}
+#partii .tier.rec .amt small{color:var(--brass-lt)}
+#partii .tier .why{font-size:14px;line-height:1.55;border-left:2px solid var(--brass);padding-left:12px;color:var(--ink-soft)}
+#partii .tier.rec .why{color:var(--on-night-soft)}
+#partii .tier ul{margin:0;padding:0;border-top:1px solid var(--hair)}
+#partii .tier.rec ul{border-top-color:var(--hair-n)}
+#partii .tier li{list-style:none;padding:10px 0;border-bottom:1px solid var(--hair);font-size:14.5px;line-height:1.45;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:12px}
+#partii .tier.rec li{border-bottom-color:var(--hair-n)}
+#partii .tier li b{font-weight:600}
+#partii .tier li span{color:var(--ink-soft)}
+#partii .tier.rec li span{color:var(--on-night-soft)}
+#partii .tier .total{margin-top:auto;padding-top:10px;font:600 11px/1.4 var(--f);letter-spacing:.18em;text-transform:uppercase;color:var(--bronze)}
+#partii .tier.rec .total{color:var(--brass-lt)}
+@media (max-width:1000px){#partii .tiers{grid-template-columns:1fr}}
+#partii .addon{margin-top:24px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center;border:1px solid var(--ink);padding:20px 24px}
+#partii .addon b.t{font-family:var(--a);font-weight:400;font-size:20px;letter-spacing:.06em}
+#partii .addon p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+#partii .addon .amt{font-stretch:62%;font-weight:800;font-size:46px;line-height:.85}
+#partii .addon .amt small{font-size:.3em;font-weight:600;font-stretch:100%;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);margin-left:4px}
+@media (max-width:760px){#partii .addon{grid-template-columns:1fr}}
+#partii .note{margin-top:22px;font-size:14.5px;color:var(--ink-soft);max-width:80ch}
+#partii .tbl{width:100%;border-collapse:collapse;font-size:14.5px}
+#partii .tbl th,#partii .tbl td{text-align:left;padding:12px 14px 12px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+#partii .tbl thead th{font:600 10.5px/1.4 var(--f);letter-spacing:.2em;text-transform:uppercase;color:var(--bronze);border-bottom:1px solid var(--ink)}
+#partii .tbl td.n{font-stretch:62%;font-weight:800;font-size:24px;line-height:1;white-space:nowrap}
+#partii .tbl tr.tot td{font-weight:600;border-bottom:1px solid var(--ink)}
+#partii .tbl small{color:var(--ink-soft);display:block;font-size:13px}
+#partii .dk .tbl th,#partii .dk .tbl td,#partii .dk2 .tbl th,#partii .dk2 .tbl td{border-bottom-color:var(--hair-n)}
+#partii .dk .tbl thead th,#partii .dk2 .tbl thead th{color:var(--brass-lt);border-bottom-color:var(--brass)}
+#partii .dk .tbl small,#partii .dk2 .tbl small{color:var(--on-night-soft)}
+#partii .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#partii .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+@media (max-width:900px){#partii .two{grid-template-columns:1fr}}
+#partii .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);margin-bottom:40px}
+#partii .flow div{padding:22px 22px 14px 0;display:grid;gap:8px}
+#partii .flow div + div{padding-left:22px;border-left:1px solid var(--hair)}
+#partii .flow b{font-stretch:62%;font-weight:800;font-size:64px;line-height:.85;color:var(--bronze)}
+#partii .flow p{margin:0;font-size:15px}
+@media (max-width:760px){#partii .flow{grid-template-columns:1fr}
+#partii .flow div + div{padding-left:0;border-left:0;border-top:1px solid var(--hair)}}
+#partii .bonus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--hair-n)}
+#partii .bonus div{padding:26px 26px 10px 0;display:grid;gap:10px;align-content:start}
+#partii .bonus div + div{padding-left:26px;border-left:1px solid var(--hair-n)}
+#partii .bonus i{font-style:normal;font-stretch:62%;font-weight:800;font-size:40px;line-height:1;color:var(--brass)}
+#partii .bonus h3{font-weight:500;font-size:19px;font-family:var(--s)}
+#partii .bonus p{margin:0;font-size:14.5px;color:var(--on-night-soft)}
+#partii .deadline{margin-top:34px;display:inline-flex;gap:14px;align-items:center;border:1px solid var(--brass);padding:14px 18px;font:600 11px/1.3 var(--f);letter-spacing:.2em;text-transform:uppercase;color:var(--brass-lt)}
+@media (max-width:900px){#partii .bonus{grid-template-columns:1fr}
+#partii .bonus div + div{padding-left:0;border-left:0;border-top:1px solid var(--hair-n)}}
+#partii .work{border:1px dashed var(--bronze);padding:clamp(28px,3vw,44px);display:grid;gap:14px;max-width:820px}
+#partii .work b{font-family:var(--s);font-weight:400;font-size:24px}
+#partii .work p{margin:0;color:var(--ink-soft)}
+#partii .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border:1px solid currentColor;font:600 11px/1 var(--f);letter-spacing:.2em;text-transform:uppercase;color:inherit;text-decoration:none;width:max-content}
+#partii .btn.br{background:var(--brass);border-color:var(--brass);color:var(--night)}
+#partii .agenda{display:grid;border-top:1px solid var(--hair-n)}
+#partii .agenda div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;padding:18px 0;border-bottom:1px solid var(--hair-n);font-size:16.5px;line-height:1.45}
+#partii .agenda span{font-stretch:62%;font-weight:800;font-size:26px;line-height:1;color:var(--brass)}
+#partii .agenda small{display:block;color:var(--on-night-soft);font-size:14px;margin-top:4px}
+#partii .close{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(28px,5vw,80px)}
+#partii .close .who{display:grid;gap:8px;align-content:start}
+#partii .close .who b{font-stretch:115%;font-weight:200;font-size:40px;letter-spacing:-.03em;line-height:1}
+#partii .close .who span{color:var(--on-night-soft)}
+@media (max-width:900px){#partii .close{grid-template-columns:1fr}}
+#partii .foot{padding:28px 0 40px;background:var(--night);color:var(--on-night-soft);font-size:12.5px;line-height:1.6;border-top:1px solid var(--hair-n)}
+#partii .draft{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);background:var(--brass);color:var(--night);font:700 10px/1 var(--f);letter-spacing:.22em;text-transform:uppercase;padding:9px 14px;z-index:9}
+#partii{background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--f)}
+#partii section{display:block}
+body.pres #partii{display:none}
+
+</style>
+<div id="partii">
+
+<!-- PART II HERO -->
+<section id="p2-hero">
+  <div class="wrap">
+    <div class="brand"><b>BOTTGER &amp; ASSOCIATES</b> × DAILY GRIND MEDIA</div>
+    <div class="track"><span class="was"><i>I</i>The vision</span><span class="rule"></span><span class="now"><i>II</i>The plan</span></div>
+    <h1 class="p2-h">Built around<br><em>what you told us.</em></h1>
+    <p class="lede" style="max-width:58ch">Thank you, Lauren and Faith, for the time on December 16. You asked for a pathway plan and pricing options. Here it is: one integrated system, a content plan grounded in research, and three ways to start.</p>
+    <nav class="toc" aria-label="Part II contents">
+      <a href="#heard"><b>07</b>What we heard and why this plan</a>
+      <a href="#hub"><b>08</b>One hub and how content is made</a>
+      <a href="#levels"><b>09</b>The Build and three monthly levels</a>
+      <a href="#next"><b>10</b>Investment, bonus and next steps</a>
+    </nav>
+  </div>
+</section>
+
+<!-- 07 WHAT WE HEARD -->
+<section id="heard">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>07</span>What we heard</span><h2 class="h2">Fifteen years of referrals. <em>Now, a presence to match.</em></h2></div>
+      <p class="lede">Bottger has grown entirely through clients and financial professionals who refer you. For 2027 you want to grow specific lines and build an online presence that reflects the brand your clients already know.</p>
+    </div>
+    <div class="heard">
+      <div><b>The lead flow comes first.</b><p>Your quick quote feeds EZLynx, but it isn’t up to date, and you’re exploring Canopy Connect. The plan starts by fixing how a new client reaches you.</p></div>
+      <div><b>The website is ready for its next chapter.</b><p>A refreshed site, built from the direction you liked in Part I, with a page for each line you want to grow.</p></div>
+      <div><b>AI search matters.</b><p>As you put it, you need to get on board. Every level is built to make Bottger the answer in Google and in tools like ChatGPT.</p></div>
+      <div><b>Presentation has to match your clients.</b><p>You serve high-profile clients, so every piece is planned, produced on cinema cameras and approved by you before it goes out.</p></div>
+      <div><b>You wanted to know how content gets made.</b><p>Do we script it or just film? Both. Section 08 walks through the process, start to finish.</p></div>
+      <div><b>Your time is limited.</b><p>One focused shoot a month feeds everything. You review and approve; we do the rest.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY: RESEARCH -->
+<section class="dk">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>07</span>Why this plan</span><h2 class="h2">The research <em>behind every choice.</em></h2></div>
+      <p class="lede">We studied how people now find and choose local businesses like yours, and how often to post for steady growth. Each level of the plan follows from these findings.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="n">45%</span><p>of US consumers now use ChatGPT or other AI tools to find local businesses, up from 6% a year earlier.</p><span class="so">So every level includes AI search, starting with the Build.</span></div>
+      <div class="stat"><span class="n">74%</span><p>only care about reviews from the last three months, and 47% won’t use a business with fewer than 20.</p><span class="so">So a review request goes out after every new policy and renewal.</span></div>
+      <div class="stat"><span class="n">#1</span><p>A dedicated page for each service is the top factor for local search results.</p><span class="so">So the new site and the landing pages give each line its own page.</span></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="n">5×</span><p>Accounts that post consistently earn nearly five times more engagement per post than occasional posters.</p><span class="so">So we commit to a steady weekly cadence, not bursts.</span></div>
+      <div class="stat"><span class="n">2–5</span><p>LinkedIn posts a week is the range for steady growth in reach and engagement.</p><span class="so">So LinkedIn runs at that pace, where your referral partners are.</span></div>
+      <div class="stat"><span class="n">2.6%</span><p>engagement on personal LinkedIn profiles, against 1.6% for company pages, from about the same reach.</p><span class="so">So we recommend Lauren posts from her own profile. We draft; she approves.</span></div>
+    </div>
+    <p class="src" style="margin-top:30px">Sources: <a href="https://www.brightlocal.com/research/local-consumer-review-survey/">BrightLocal Local Consumer Review Survey 2026</a> · <a href="https://whitespark.ca/local-search-ranking-factors/">Whitespark Local Search Ranking Factors 2026</a> · <a href="https://buffer.com/resources//instagram-algorithms/">Buffer, Instagram algorithm 2026</a> · <a href="https://buffer.com/resources/how-often-to-post-on-linkedin/">Buffer, LinkedIn posting frequency (2M+ posts)</a> · <a href="https://metricool.com/linkedin-trends/">Metricool 2026 LinkedIn study</a>.</p>
+  </div>
+</section>
+
+<!-- 08 HUB -->
+<section id="hub">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>08</span>One hub</span><h2 class="h2">Everything in one place: <em>GoHighLevel.</em></h2></div>
+      <p class="lede">Your website, leads, social platforms, reviews and reporting all run through one hub, set up in Bottger’s name and fully integrated. You own it, and one login shows you everything.</p>
+    </div>
+    <div class="hub">
+      <div><span class="lab">Every platform</span><h3>One calendar, one inbox</h3><p>Instagram, Facebook, LinkedIn, YouTube and your Google Business Profile, with comments and messages in one place.</p></div>
+      <div><span class="lab">Every lead</span><h3>From quote to policy</h3><p>The quick quote and line pages route each lead to the right producer, with text and email follow-up and a clear pipeline.</p></div>
+      <div><span class="lab">Reputation</span><h3>Reviews on autopilot</h3><p>A review request after every new policy and renewal, and replies managed in the same place.</p></div>
+      <div><span class="lab">Reporting</span><h3>One monthly report</h3><p>Search, social, leads and ads in a single view, so you can see what’s working.</p></div>
+    </div>
+    <div class="callout"><b>Training</b><p>Lo works with your team directly to show them how to run the hub day to day: the inbox, the pipeline, reviews and the content calendar. It keeps working for you, not only for us. The same hub is ready for what comes next: email newsletters, nurture campaigns for each line, lead magnets and renewal reminders.</p></div>
+  </div>
+</section>
+
+<!-- 08 HOW CONTENT IS MADE -->
+<section class="dk2">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>08</span>How content is made</span><h2 class="h2">Planned first. <em>Then filmed.</em></h2></div>
+      <p class="lede">Some pieces are scripted word for word. Most are guided, so they sound like you. Nothing is filmed without a plan you’ve approved, and nothing is published without your sign-off.</p>
+    </div>
+    <div class="steps">
+      <div><i>01</i><h3>Discovery</h3><p>A short form captures your brand, your clients, the lines to grow and the month’s goal.</p></div>
+      <div><i>02</i><h3>Strategy</h3><p>We set your content pillars and the monthly plan, and review it together.</p></div>
+      <div><i>03</i><h3>Shoot blueprint</h3><p>The shot list, talking points, questions and the moments we want to capture.</p></div>
+      <div><i>04</i><h3>Production day</h3><p>At your office, a client’s property or our Del Mar studio. We guide you with questions; a teleprompter is there if you want it.</p></div>
+      <div><i>05</i><h3>Edit, approve, publish</h3><p>Walter edits on cinema-quality footage, you approve, and we publish through GoHighLevel.</p></div>
+    </div>
+    <span class="lab" style="display:block;margin-top:44px">What a production day can capture</span>
+    <div class="formats">
+      <span><b>Questions clients ask:</b> one short answer per clip, for each line</span>
+      <span><b>Your team:</b> who you are and why you do this work</span>
+      <span><b>Client stories:</b> with clients who choose to take part</span>
+      <span><b>Partner spotlights:</b> the professionals who refer you</span>
+      <span><b>Office and community:</b> the team at work and around North County</span>
+      <span><b>Conversations (optional):</b> a longer talk with a referral partner</span>
+    </div>
+  </div>
+</section>
+
+<!-- 09 THE BUILD -->
+<section id="levels">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>09</span>The Build</span><h2 class="h2">The foundation, <em>built once.</em></h2></div>
+      <p class="lede">The Build sets up everything the monthly work runs on. It’s a one-time investment, and Bottger owns all of it.</p>
+    </div>
+    <div class="build">
+      <ol class="list">
+        <li><div><b>Website</b><span>Six core pages built from the direction you liked in Part I: home, team, coverage overview, coverage review request, insights and contact.</span></div></li>
+        <li><div><b>GoHighLevel hub</b><span>Set up in your name and integrated with the website, forms, a new quick quote, routing by line, text and email follow-up, the pipeline, a landing page for each of up to three lines, review requests, and all your social accounts and Google profile.</span></div></li>
+        <li><div><b>Search and AI launch</b><span>We fix the issues we found, make your name and hours match everywhere, rebuild your Google Business Profile, set up for AI search, and refresh Lauren’s LinkedIn profile.</span></div></li>
+        <li><div><b>Team training</b><span>Hands-on sessions with Lo so your team can run the hub with confidence.</span></div></li>
+      </ol>
+      <div class="price">
+        <span class="lab">The Build · one-time</span>
+        <div class="big">$4,000</div>
+        <p>Or two payments of $2,000 across the first two months.</p>
+        <div class="row"><span>GoHighLevel subscription and domain</span><b>In Bottger’s name</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 MONTHLY LEVELS -->
+<section class="bone">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>09</span>Monthly levels</span><h2 class="h2">Three ways <em>to grow.</em></h2></div>
+      <p class="lede">Each level builds on the one before it, in three-month terms. Every level includes the GoHighLevel hub, care and a monthly report.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier">
+        <h3>Foundation</h3>
+        <p class="for">Be found and trusted on Google and in AI search.</p>
+        <div class="amt">$1,250<small>/ month</small></div>
+        <p class="why">Most local clients now choose who to call from search results, AI answers and recent reviews. Foundation makes sure Bottger shows up well in all three.</p>
+        <ul>
+          <li><b>Google profile</b><span>1 post a week, new photos monthly</span></li>
+          <li><b>Reviews</b><span>A request after every new policy and renewal</span></li>
+          <li><b>Website</b><span>2 SEO-optimized articles a month</span></li>
+          <li><b>AI search</b><span>Ongoing optimization so Bottger is the answer</span></li>
+          <li><b>Care</b><span>Website and GoHighLevel kept updated and working</span></li>
+          <li><b>Report</b><span>Monthly</span></li>
+        </ul>
+        <span class="total">About 6 pieces a month</span>
+      </div>
+      <div class="tier rec">
+        <span class="tag">Recommended</span>
+        <h3>Presence</h3>
+        <p class="for">Show the people behind the brand, every week.</p>
+        <div class="amt">$3,250<small>/ month</small></div>
+        <p class="why">Consistency is what grows reach. Presence runs the cadence the research supports on every platform your clients and partners use, from one shoot a month.</p>
+        <ul>
+          <li><b>Everything in Foundation</b><span>Google, reviews, articles, AI search, care</span></li>
+          <li><b>Production day</b><span>One half-day shoot a month</span></li>
+          <li><b>Instagram</b><span>3 posts a week (2 Reels, 1 carousel), plus Stories</span></li>
+          <li><b>LinkedIn</b><span>Company page 2–3 a week; Lauren 1–2 a week, drafted by us and approved by her</span></li>
+          <li><b>Facebook</b><span>3 a week</span></li>
+          <li><b>YouTube</b><span>1 long video a month</span></li>
+          <li><b>Community</b><span>Comments and messages managed in the hub</span></li>
+        </ul>
+        <span class="total">About 40 social posts a month</span>
+      </div>
+      <div class="tier">
+        <h3>Growth</h3>
+        <p class="for">Lead the conversation in North County.</p>
+        <div class="amt">$4,750<small>/ month</small></div>
+        <p class="why">Posting more often lifts reach further. Growth speeds up the cadence and adds the Authority Blueprint: a complete monthly plan and copy set, plus email.</p>
+        <ul>
+          <li><b>Everything in Presence</b><span>Shoot, platforms, community</span></li>
+          <li><b>Faster cadence</b><span>Instagram 4–5 a week; LinkedIn company 3–4 and Lauren 2–3; Facebook 3–4</span></li>
+          <li><b>YouTube</b><span>2 long videos a month</span></li>
+          <li><b>Website</b><span>4 articles a month</span></li>
+          <li><b>Email</b><span>9 a month through GoHighLevel</span></li>
+          <li><b>Authority Blueprint</b><span>Monthly strategy, copy and a library of ideas for your team</span></li>
+        </ul>
+        <span class="total">About 56 social posts a month</span>
+      </div>
+    </div>
+    <div class="addon">
+      <b class="t">Add-on · Paid ads</b>
+      <p>Meta ads management for one line, with three ad versions cut from your shoot and results in your monthly report. Available with Presence or Growth. Ad spend is paid directly by Bottger.</p>
+      <div class="amt">$750<small>/ month</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERABLES -->
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>09</span>Deliverables</span><h2 class="h2">One shoot, <em>a full month.</em></h2></div>
+      <p class="lede">The posts aren’t all unique pieces. About 15 originals come from each shoot, and each one is adapted for every platform: cut to the right length, re-captioned and resized. That’s how one focused shoot becomes about 40 posts.</p>
+    </div>
+    <div class="flow">
+      <div><b>1</b><p>Half-day production day, with about an hour of your team on camera</p></div>
+      <div><b>15</b><p>Original pieces: 10 short videos, 4 carousels and 1 long video, plus about 10 photos</p></div>
+      <div><b>40</b><p>Social posts across Instagram, Facebook and LinkedIn at Presence, plus Google, YouTube and the website</p></div>
+    </div>
+    <div class="two">
+      <div>
+        <span class="lab">What we create each month</span>
+        <div class="scroll"><table class="tbl" style="margin-top:12px">
+          <thead><tr><th></th><th>Foundation</th><th>Presence</th><th>Growth</th></tr></thead>
+          <tbody>
+            <tr><td>Production day</td><td>None</td><td>1 half day</td><td>1 half day</td></tr>
+            <tr><td>Long videos</td><td>None</td><td>1</td><td>2</td></tr>
+            <tr><td>Short videos and Reels</td><td>None</td><td>10</td><td>14</td></tr>
+            <tr><td>Carousels and graphics</td><td>None</td><td>4</td><td>6</td></tr>
+            <tr><td>Edited photos</td><td>None</td><td>About 10</td><td>About 10</td></tr>
+            <tr><td>SEO-optimized articles</td><td>2</td><td>2</td><td>4</td></tr>
+            <tr><td>Google profile posts</td><td>4</td><td>4</td><td>4</td></tr>
+            <tr><td>Emails</td><td>None</td><td>None</td><td>9</td></tr>
+            <tr><td>Monthly report</td><td>1</td><td>1</td><td>1</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div>
+        <span class="lab">Where it’s published each month</span>
+        <div class="scroll"><table class="tbl" style="margin-top:12px">
+          <thead><tr><th>Platform</th><th>Presence</th><th>Growth</th></tr></thead>
+          <tbody>
+            <tr><td>Instagram</td><td>12<small>8 Reels, 4 carousels</small></td><td>18<small>12 Reels, 6 carousels</small></td></tr>
+            <tr><td>Facebook</td><td>12<small>Adapted from Instagram</small></td><td>14<small>Blueprint posts paired with Reels and carousels</small></td></tr>
+            <tr><td>LinkedIn, company</td><td>10<small>Clips, carousels, articles</small></td><td>14<small>Clips, carousels, articles</small></td></tr>
+            <tr><td>LinkedIn, Lauren</td><td>6<small>Her take on the month’s topics</small></td><td>10<small>Written in her voice</small></td></tr>
+            <tr class="tot"><td>Social posts</td><td>40</td><td>56</td></tr>
+            <tr><td>Google profile</td><td>4</td><td>4</td></tr>
+            <tr><td>YouTube</td><td>1</td><td>2</td></tr>
+            <tr><td>Website articles</td><td>2</td><td>4</td></tr>
+            <tr><td>Email</td><td>None</td><td>9</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTHORITY BLUEPRINT -->
+<section class="dk">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>09</span>Growth · Authority Blueprint</span><h2 class="h2">A month of authority, <em>planned and written.</em></h2></div>
+      <p class="lede">Each month, the Authority Blueprint turns your long video into a complete strategy and copy set: positioning, a voice guide, research into what your clients are asking, content pillars, a monthly theme and a four-week plan. Then it delivers two things.</p>
+    </div>
+    <div class="two">
+      <div>
+        <span class="lab">What we publish for you</span>
+        <table class="tbl" style="margin-top:12px"><tbody>
+          <tr><td>LinkedIn posts in Lauren’s voice</td><td class="n">10</td></tr>
+          <tr><td>Document carousels for LinkedIn, Instagram and Facebook</td><td class="n">4</td></tr>
+          <tr><td>Facebook posts</td><td class="n">10</td></tr>
+          <tr><td>Emails, sent through GoHighLevel</td><td class="n">9</td></tr>
+          <tr><td>Additional SEO articles</td><td class="n">2</td></tr>
+          <tr><td>Static ads, ready for paid campaigns</td><td class="n">4</td></tr>
+          <tr><td>Quote cards</td><td class="n">5</td></tr>
+          <tr><td>Episode titles, description, show notes and intro</td><td class="n">1 set</td></tr>
+          <tr><td>30-day publishing calendar</td><td class="n">1</td></tr>
+        </tbody></table>
+      </div>
+      <div>
+        <span class="lab">Ideas and copy for your team</span>
+        <table class="tbl" style="margin-top:12px"><tbody>
+          <tr><td>Hook library: opening lines for posts, videos and emails</td><td class="n">30</td></tr>
+          <tr><td>Call-to-action library</td><td class="n">20</td></tr>
+          <tr><td>Story sequences to post in the moment</td><td class="n">10</td></tr>
+          <tr><td>Future video and episode topics</td><td class="n">12</td></tr>
+        </tbody></table>
+        <p class="lede" style="font-size:15.5px">About 120 assets a month in all. Your team can use the library whenever they like, on top of everything we publish.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 INVESTMENT -->
+<section id="next">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>10</span>Investment</span><h2 class="h2">Your first <em>90 days.</em></h2></div>
+      <p class="lede">The Build plus the first three-month term. With the Build split, the first two months include a $2,000 Build payment.</p>
+    </div>
+    <div class="scroll"><table class="tbl">
+      <thead><tr><th>Level</th><th>First 90 days</th><th>Months 1 and 2</th><th>Month 3 onward</th></tr></thead>
+      <tbody>
+        <tr><td>Foundation</td><td class="n">$7,750</td><td class="n">$3,250</td><td class="n">$1,250</td></tr>
+        <tr><td>Presence <small>Recommended</small></td><td class="n">$13,750</td><td class="n">$5,250</td><td class="n">$3,250</td></tr>
+        <tr><td>Growth</td><td class="n">$18,250</td><td class="n">$6,750</td><td class="n">$4,750</td></tr>
+        <tr><td>Paid ads add-on <small>Optional, with Presence or Growth</small></td><td class="n">+$2,250</td><td class="n">+$750</td><td class="n">+$750</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Paid separately by Bottger: the GoHighLevel subscription, the domain and any ad spend.</p>
+  </div>
+</section>
+
+<!-- 10 SIGNING BONUS -->
+<section class="dk2">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="ey"><span>10</span>Signing bonus</span><h2 class="h2">Start the year <em>ready.</em></h2></div>
+      <p class="lede">Approve your plan by January 15, 2027, and we’ll include the following at no cost.</p>
+    </div>
+    <div class="bonus">
+      <div><i>01</i><h3>Team photo shoot refresh</h3><p>New headshots and office photography for the website, your Google profile and Lauren’s LinkedIn.</p></div>
+      <div><i>02</i><h3>“Meet the team” series</h3><p>A short video for each team member, so clients meet the people behind Bottger before they call.</p></div>
+      <div><i>03</i><h3>12-month price lock</h3><p>Your monthly rate holds for a full year.</p></div>
+    </div>
+    <span class="deadline">Approve by January 15, 2027</span>
+  </div>
+</section>
+
+<!-- SELECTED WORK (placeholder) -->
+<section class="bone">
+  <div class="wrap">
+    <span class="ey"><span>10</span>Selected work</span>
+    <h2 class="h2">See the quality <em>for yourself.</em></h2>
+    <div class="work" style="margin-top:36px">
+      <b>A selection of our recent work.</b>
+      <p>Large-scale productions, podcast clips filmed in our Del Mar studio, website builds and a range of other projects, chosen to show the quality and craft we’d bring to Bottger.</p>
+      <p>It includes some of our past insurance work. The vision for Bottger &amp; Associates goes further: a more stylized, on-brand look made to match your team and your brand.</p>
+      <a class="btn br" href="https://www.dropbox.com/scl/fo/ayoa9vk047w5amz0t4o5o/AKcp43plxQTrJZnCmoGuE6U?rlkey=qzg3x89irhul91mn5otzjm58k&amp;st=pcyypqfz&amp;dl=0" target="_blank" rel="noopener">View the portfolio</a>
+    </div>
+  </div>
+</section>
+
+<!-- NEXT STEPS -->
+<section class="dk">
+  <div class="wrap">
+    <span class="ey"><span>10</span>Next steps</span>
+    <h2 class="h2">Let’s keep it <em>simple.</em></h2>
+    <div class="close" style="margin-top:40px">
+      <div class="agenda">
+        <div><span>01</span><div>Review the plan and choose a level<small>Questions welcome at any point.</small></div></div>
+        <div><span>02</span><div>Meet in person at your office<small>Walter and Lo come to you to talk through goals and the lines to grow first.</small></div></div>
+        <div><span>03</span><div>Approve by January 15, 2027<small>To include the signing bonus.</small></div></div>
+        <div><span>04</span><div>Discovery form and the Build begin<small>The GoHighLevel hub, website and search launch.</small></div></div>
+        <div><span>05</span><div>Your first production day<small>Planned with you before any camera comes out.</small></div></div>
+      </div>
+      <div class="who">
+        <span class="lab">Daily Grind Media</span>
+        <b>Lo Anderson</b>
+        <span>Account Strategy &amp; Growth</span>
+        <span>lo@dailygrindmediapro.com</span>
+        <span style="margin-top:16px">Walter Fontanilla · Creative Director</span>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="foot"><div class="wrap">Research figures are from the cited 2026 sources and describe US consumers and social platforms generally, not Bottger specifically. Deliverable counts are monthly targets. The signing bonus applies to plans approved by January 15, 2027.</div></div>
+
+</div>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-p2]");if(!a)return;var x=document.getElementById("index-x");var idx=document.getElementById("index");if(idx&&idx.classList.contains("open")&&x)x.click();});</script>
+
 
 <div class="pbar" id="pbar">
   <button class="btn sm" id="pv-prev" aria-label="Previous slide">←</button>
